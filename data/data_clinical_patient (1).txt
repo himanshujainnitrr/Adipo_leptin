@@ -1,0 +1,2510 @@
+PATIENT_ID	SEX	AGE_AT_DIAGNOSIS	CLAUDIN_SUBTYPE	CELLULARITY
+MB-0000	Female	75.65	claudin-low	
+MB-0002	Female	43.19	LumA	High
+MB-0005	Female	48.87	LumB	High
+MB-0006	Female	47.68	LumB	Moderate
+MB-0008	Female	76.97	LumB	High
+MB-0010	Female	78.77	LumB	Moderate
+MB-0014	Female	56.45	LumB	Moderate
+MB-0020	Female	70	Normal	High
+MB-0022	Female	89.08	claudin-low	Moderate
+MB-0025	Female	76.24		
+MB-0028	Female	86.41	LumB	Moderate
+MB-0035	Female	84.22	Her2	High
+MB-0036	Female	85.49	LumA	Moderate
+MB-0039	Female	70.91	LumB	High
+MB-0045	Female	45.27	claudin-low	High
+MB-0046	Female	83.02	LumA	High
+MB-0048	Female	51.46	claudin-low	Low
+MB-0050	Female	44.64	Normal	Moderate
+MB-0053	Female	70.02	LumB	High
+MB-0054	Female	66.91	LumB	Moderate
+MB-0056	Female	62.62	LumB	High
+MB-0059	Female	75.58	LumA	High
+MB-0060	Female	45.43	LumB	High
+MB-0062	Female	52.14	Basal	High
+MB-0064	Female	69.13	LumB	Moderate
+MB-0066	Female	61.49	LumB	High
+MB-0068	Female	51.01	LumA	High
+MB-0071	Female	68.42	LumB	High
+MB-0079	Female	50.42	Her2	High
+MB-0081	Female	49.61	claudin-low	Moderate
+MB-0083	Female	64.85	LumB	Moderate
+MB-0093	Female	43.55	LumB	High
+MB-0095	Female	80.5	LumB	High
+MB-0097	Female	78.19	LumA	High
+MB-0099	Female	51.58	LumB	Moderate
+MB-0100	Female	68.68	Basal	Low
+MB-0101	Female	46.89	Normal	Moderate
+MB-0102	Female	51.38	LumB	High
+MB-0106	Female	49.87	LumA	Moderate
+MB-0107	Female	65.59	LumB	Moderate
+MB-0108	Female	43.15	claudin-low	Low
+MB-0109	Female	82.53	Basal	High
+MB-0110	Female	45.73	claudin-low	Low
+MB-0111	Female	54.23	LumA	High
+MB-0112	Female	83.89	LumA	High
+MB-0113	Female	36.96	Her2	Low
+MB-0114	Female	48.59	LumA	Low
+MB-0115	Female	39.84	Basal	Moderate
+MB-0116	Female	42.55	Normal	Moderate
+MB-0117	Female	60.07	LumA	Moderate
+MB-0119	Female	82.73	LumB	High
+MB-0120	Female	72.1	LumB	Moderate
+MB-0121	Female	78.73	LumA	Moderate
+MB-0122	Female	58.95	LumA	Moderate
+MB-0123	Female	76.89	LumB	Moderate
+MB-0124	Female	43.46	LumA	Low
+MB-0125	Female	73.98	LumB	Low
+MB-0126	Female	61.95	LumA	Moderate
+MB-0127	Female	52.11	Normal	
+MB-0128	Female	57.4	claudin-low	Low
+MB-0129	Female	63.53	Her2	Low
+MB-0130	Female	56.75	LumA	Low
+MB-0131	Female	69.16	LumA	Moderate
+MB-0133	Female	58.89	LumA	Moderate
+MB-0134	Female	73.11	LumB	High
+MB-0135	Female	74.09	LumB	Moderate
+MB-0136	Female	72.3	LumA	High
+MB-0138	Female	51.33	LumA	Moderate
+MB-0139	Female	47.62	LumA	Moderate
+MB-0140	Female	74.07	LumB	High
+MB-0142	Female	57.99	LumA	Moderate
+MB-0143	Female	85.39	LumA	High
+MB-0144	Female	79.73	LumB	High
+MB-0145	Female	62.4	LumA	Moderate
+MB-0146	Female	81	LumB	High
+MB-0147	Female	79.28	LumA	High
+MB-0148	Female	53.16	Her2	High
+MB-0149	Female	77.13	Basal	Low
+MB-0150	Female	70.22	Basal	High
+MB-0151	Female	67.7	LumB	Moderate
+MB-0152	Female	63.77	Her2	High
+MB-0153	Female	67.12	claudin-low	High
+MB-0154	Female	62.46	LumA	Moderate
+MB-0155	Female	62.72	claudin-low	Moderate
+MB-0156	Female	60.85	claudin-low	Low
+MB-0157	Female	71.5	claudin-low	Moderate
+MB-0158	Female	50.43	Basal	Moderate
+MB-0159	Female	51.04	Basal	Low
+MB-0160	Female	36.66	Normal	
+MB-0162	Female	57.56	LumA	High
+MB-0163	Female	84.73	Basal	High
+MB-0164	Female	37.87	claudin-low	High
+MB-0165	Female	53.75	LumA	Moderate
+MB-0166	Female	44.98	LumA	Moderate
+MB-0167	Female	76.4	LumB	High
+MB-0168	Female	60.26	claudin-low	Low
+MB-0169	Female	79.28	Normal	Low
+MB-0170	Female	83.35	LumA	Low
+MB-0171	Female	64.57	Normal	Moderate
+MB-0172	Female	48.11	LumA	Low
+MB-0173	Female	83.99	LumB	High
+MB-0174	Female	59.18	claudin-low	Low
+MB-0175	Female	69.51	LumA	
+MB-0176	Female	38.78	LumA	Moderate
+MB-0177	Female	85.94	LumA	Low
+MB-0178	Female	74.63	LumB	High
+MB-0179	Female	56.39	claudin-low	Low
+MB-0180	Female	51.69	LumA	Moderate
+MB-0181	Female	68.45	LumA	Moderate
+MB-0184	Female	68.41	LumA	Moderate
+MB-0185	Female	76.84	LumB	Moderate
+MB-0188	Female	82.65	Her2	High
+MB-0189	Female	57.79	Normal	Moderate
+MB-0191	Female	81.02	Basal	High
+MB-0192	Female	62.55	claudin-low	Moderate
+MB-0193	Female	51.54	LumB	High
+MB-0194	Female	56.45	LumA	High
+MB-0195	Female	75.18	LumB	High
+MB-0197	Female	50.48	LumB	High
+MB-0198	Female	43.37	LumB	High
+MB-0199	Female	57.56	LumA	High
+MB-0200	Female	69.86	Basal	Moderate
+MB-0201	Female	49.5	Basal	Moderate
+MB-0202	Female	46	LumA	High
+MB-0203	Female	86.24	LumA	High
+MB-0204	Female	79.38	LumA	Moderate
+MB-0205	Female	53.56	Normal	Low
+MB-0206	Female	55.02	claudin-low	High
+MB-0207	Female	48.13	LumA	High
+MB-0209	Female	67.17	claudin-low	Moderate
+MB-0210	Female	63.14	claudin-low	
+MB-0211	Female	42.95	claudin-low	Moderate
+MB-0214	Female	41.41	Basal	High
+MB-0215	Female	75.63	LumB	High
+MB-0218	Female	43.39	LumB	High
+MB-0220	Female	37.24	claudin-low	High
+MB-0221	Female	77.72	Her2	Moderate
+MB-0222	Female	50.31	claudin-low	High
+MB-0223	Female	50.45	LumA	High
+MB-0224	Female	44.01	LumA	Moderate
+MB-0225	Female	59.15	LumB	Moderate
+MB-0226	Female	58.21	LumA	Low
+MB-0227	Female	52.95	LumA	
+MB-0228	Female	63.35	Normal	Low
+MB-0229	Female	45.5	LumA	High
+MB-0230	Female	41.98	Her2	
+MB-0231	Female	71.57	LumA	Low
+MB-0232	Female	44.73	LumA	High
+MB-0233	Female	77.77	LumA	Moderate
+MB-0234	Female	56.27	LumB	High
+MB-0235	Female	52.55	LumA	Low
+MB-0236	Female	43.63	LumA	Moderate
+MB-0238	Female	52.19	claudin-low	High
+MB-0239	Female	77.85	LumA	High
+MB-0241	Female	55.09	claudin-low	Moderate
+MB-0242	Female	51.25	LumB	Moderate
+MB-0243	Female	53.72	LumB	High
+MB-0244	Female	67.83	Normal	Low
+MB-0245	Female	54.76	LumA	High
+MB-0247	Female	66.75	LumA	Moderate
+MB-0248	Female	45.76	LumA	High
+MB-0249	Female	53.45	Her2	High
+MB-0253	Female	69.19	Normal	
+MB-0256	Female	53.1	LumA	High
+MB-0257	Female	57.61	LumA	Moderate
+MB-0258	Female	62.7	LumA	High
+MB-0259	Female	38.99	Basal	High
+MB-0260	Female	78.26	LumA	High
+MB-0261	Female	63.93	LumB	High
+MB-0262	Female	55.44	Her2	High
+MB-0263	Female	76.49	LumA	Moderate
+MB-0264	Female	83.93	Her2	High
+MB-0265	Female	46.44	claudin-low	Moderate
+MB-0266	Female	84.88	LumA	Moderate
+MB-0268	Female	66.54	LumB	High
+MB-0269	Female	45.39	claudin-low	Low
+MB-0270	Female	29.98	LumB	High
+MB-0272	Female	55.36	LumB	Moderate
+MB-0273	Female	68.66	LumA	Moderate
+MB-0275	Female	61.94	claudin-low	
+MB-0278	Female	34.3	Basal	Moderate
+MB-0279	Female	69.52	claudin-low	
+MB-0280	Female	47.64	Normal	
+MB-0281	Female	52.79	claudin-low	
+MB-0282	Female	51.81	claudin-low	Low
+MB-0283	Female	60.3	LumB	High
+MB-0284	Female	51.42	claudin-low	Moderate
+MB-0285	Female	48.07	claudin-low	High
+MB-0286	Female	62.92	claudin-low	Moderate
+MB-0287	Female	77.54	LumB	High
+MB-0288	Female	55.22	Normal	Low
+MB-0289	Female	75.91	claudin-low	
+MB-0290	Female	49.92	LumA	Moderate
+MB-0291	Female	51.19	LumB	Moderate
+MB-0292	Female	80.34	Her2	High
+MB-0293	Female	51.62	claudin-low	
+MB-0294	Female	46.17	Normal	Moderate
+MB-0295	Female	47.13	LumA	Moderate
+MB-0299	Female	68.83	Basal	High
+MB-0301	Female	82.46	LumA	Moderate
+MB-0302	Female	81.53	LumA	Moderate
+MB-0303	Female	47.71	claudin-low	Low
+MB-0304	Female	84.85	LumB	High
+MB-0305	Female	60.62	Normal	Low
+MB-0306	Female	82.53	LumA	High
+MB-0307	Female	41.63	claudin-low	Moderate
+MB-0308	Female	51.21	LumA	Low
+MB-0309	Female	89.43	LumA	Low
+MB-0310	Female	67.38	LumA	Moderate
+MB-0311	Female	77.94	LumB	High
+MB-0312	Female	70.49	LumB	Moderate
+MB-0313	Female	55.52	LumB	High
+MB-0314	Female	73.48	Her2	Moderate
+MB-0315	Female	56.32	LumA	Moderate
+MB-0316	Female	50.82	Basal	High
+MB-0317	Female	76.68	LumA	High
+MB-0318	Female	58.01	Normal	High
+MB-0319	Female	92.14	LumB	Moderate
+MB-0320	Female	50.98	LumA	Moderate
+MB-0321	Female	46.86	LumA	High
+MB-0322	Female	86.28	LumA	High
+MB-0324	Female	47.64	LumA	Moderate
+MB-0325	Female	79.34	LumB	High
+MB-0326	Female	51.45		
+MB-0327	Female	66.73	LumA	Moderate
+MB-0328	Female	69.62	LumB	High
+MB-0329	Female	76.84		
+MB-0333	Female	62.81	claudin-low	Low
+MB-0336	Female	74.76	LumB	High
+MB-0339	Female	90.43	LumB	Moderate
+MB-0340	Female	79.97	Basal	High
+MB-0341	Female	67.01	LumA	Moderate
+MB-0342	Female	54.96	Normal	Moderate
+MB-0343	Female	70.51	Normal	
+MB-0344	Female	59.75	Normal	Moderate
+MB-0345	Female	37.3	LumA	Moderate
+MB-0346	Female	32.61	Her2	High
+MB-0347	Female	52.24	claudin-low	Moderate
+MB-0348	Female	81.88	LumA	High
+MB-0349	Female	72.26	LumB	High
+MB-0350	Female	49.05	Basal	High
+MB-0351	Female	69.53	LumB	Moderate
+MB-0352	Female	61.32	claudin-low	Moderate
+MB-0353	Female	86.26	LumA	High
+MB-0354	Female	73.01	claudin-low	High
+MB-0356	Female	58.16	LumA	Moderate
+MB-0358	Female	57.87	LumA	Moderate
+MB-0359	Female	44.21	LumA	Moderate
+MB-0360	Female	83.58	LumB	High
+MB-0361	Female	40.5	Her2	High
+MB-0362	Female	52.79	LumA	High
+MB-0363	Female	73.24	LumB	High
+MB-0364	Female	48.67	LumA	High
+MB-0365	Female	76.84	claudin-low	Low
+MB-0366	Female	51.74	LumA	Moderate
+MB-0367	Female	70.98	claudin-low	Moderate
+MB-0368	Female	74.79	LumB	High
+MB-0369	Female	65.47	LumB	High
+MB-0370	Female	64.01	LumB	Moderate
+MB-0371	Female	78.41	LumB	Moderate
+MB-0372	Female	39.86	Basal	High
+MB-0373	Female	63.31	LumB	High
+MB-0374	Female	34.68	LumB	Moderate
+MB-0375	Female	72.69	Normal	High
+MB-0377	Female	63.25	LumA	Moderate
+MB-0378	Female	57.15	Her2	Moderate
+MB-0379	Female	48.22	LumA	High
+MB-0380	Female	83.9	LumB	High
+MB-0381	Female	33.65	Her2	High
+MB-0382	Female	59.05	LumA	Moderate
+MB-0383	Female	65.02	LumB	High
+MB-0384	Female	74.58	LumB	High
+MB-0385	Female	66.58	LumB	High
+MB-0386	Female	66.83	LumA	Moderate
+MB-0388	Female	46.63	Normal	Low
+MB-0389	Female	46.87	LumB	High
+MB-0390	Female	40.68	claudin-low	Low
+MB-0391	Female	61.23	claudin-low	Moderate
+MB-0392	Female	56.28	Normal	Moderate
+MB-0393	Female	68.74	claudin-low	Low
+MB-0394	Female	56.48	LumA	Moderate
+MB-0395	Female	80.38	Her2	High
+MB-0396	Female	56.45	Basal	High
+MB-0397	Female	58.56	LumA	High
+MB-0398	Female	56.41	LumB	Moderate
+MB-0399	Female	68.47	Her2	Low
+MB-0400	Female	55.28	claudin-low	Moderate
+MB-0401	Female	48.58	claudin-low	High
+MB-0402	Female	73.06	claudin-low	Low
+MB-0403	Female	58.96	claudin-low	High
+MB-0404	Female	60.71	LumA	High
+MB-0405	Female	72.85	LumB	High
+MB-0406	Female	69.32	LumB	Moderate
+MB-0408	Female	51.01	LumA	Moderate
+MB-0410	Female	57.41	LumA	High
+MB-0411	Female	54.6	LumA	Moderate
+MB-0412	Female	54.06	LumB	High
+MB-0413	Female	56.58	LumA	High
+MB-0414	Female	72.16	claudin-low	Low
+MB-0417	Female	54.22	Her2	Low
+MB-0418	Female	58.72	Her2	Moderate
+MB-0419	Female	77.92	LumA	High
+MB-0420	Female	34.92	claudin-low	High
+MB-0421	Female	73.53	Her2	Low
+MB-0422	Female	66.72	LumA	High
+MB-0423	Female	71.1	claudin-low	High
+MB-0424	Female	44.02	claudin-low	Moderate
+MB-0425	Female	83.17	LumA	High
+MB-0426	Female	50.48	Normal	Moderate
+MB-0427	Female	81.89	LumA	Moderate
+MB-0428	Female	85.21	LumA	High
+MB-0429	Female	78.86	LumB	High
+MB-0431	Female	63.61	LumA	High
+MB-0432	Female	60.07	claudin-low	Moderate
+MB-0434	Female	69.79	LumB	High
+MB-0435	Female	68.29	claudin-low	
+MB-0436	Female	88.29	Her2	Moderate
+MB-0437	Female	82.17	LumB	Low
+MB-0438	Female	57.41	Her2	High
+MB-0439	Female	50.32	LumB	High
+MB-0440	Female	56.73	LumB	High
+MB-0442	Female	71.58	claudin-low	Low
+MB-0443	Female	61.67	claudin-low	High
+MB-0444	Female	49.87	LumB	Moderate
+MB-0445	Female	40.07	LumA	High
+MB-0446	Female	56.96	claudin-low	Moderate
+MB-0448	Female	59.45	LumB	High
+MB-0449	Female	54.38	LumA	High
+MB-0451	Female	63.2	LumA	Moderate
+MB-0452	Female	54.43	LumB	Moderate
+MB-0453	Female	61.11	Her2	Moderate
+MB-0454	Female	90.02	LumA	Moderate
+MB-0455	Female	56.84	LumB	Moderate
+MB-0458	Female	49.28	Normal	Low
+MB-0459	Female	85.09	LumB	Low
+MB-0460	Female	81.44	claudin-low	High
+MB-0462	Female	60.5	claudin-low	Moderate
+MB-0463	Female	60.48	LumA	High
+MB-0464	Female	58.98	Basal	Low
+MB-0465	Female	87.18	LumB	Moderate
+MB-0466	Female	33.97	LumA	High
+MB-0467	Female	58.35	Her2	High
+MB-0468	Female	60.95	LumA	Moderate
+MB-0469	Female	67.94	LumB	Moderate
+MB-0470	Female	61.78	claudin-low	
+MB-0471	Female	76.49	LumA	Moderate
+MB-0472	Female	59.34	LumB	High
+MB-0474	Female	54.29	LumB	High
+MB-0475	Female	54.15	LumA	Moderate
+MB-0476	Female	54.62	claudin-low	Moderate
+MB-0478	Female	74.02	claudin-low	Low
+MB-0479	Female	33.83	Her2	High
+MB-0480	Female	51.86	LumA	High
+MB-0481	Female	54.22	Basal	High
+MB-0482	Female	39.53	Normal	Moderate
+MB-0483	Female	49.61	LumB	High
+MB-0484	Female	38.72	Her2	High
+MB-0485	Female	60.78	LumA	High
+MB-0486	Female	57.57	LumA	High
+MB-0487	Female	57.36	Normal	Low
+MB-0488	Female	50.64	Basal	
+MB-0489	Female	41.46	claudin-low	Low
+MB-0490	Female	81.9	LumA	Low
+MB-0491	Female	43.4	LumA	High
+MB-0492	Female	85.21	LumB	
+MB-0494	Female	77.22	claudin-low	Moderate
+MB-0495	Female	63.19	claudin-low	Low
+MB-0496	Female	60	Normal	High
+MB-0497	Female	57.27	LumA	High
+MB-0499	Female	50.15	claudin-low	Low
+MB-0500	Female	36.56	Basal	High
+MB-0501	Female	48.93	LumA	Moderate
+MB-0502	Female	56.41	claudin-low	Low
+MB-0503	Female	60.77	LumA	High
+MB-0504	Female	68.16	LumA	Moderate
+MB-0505	Female	56.38	LumA	Moderate
+MB-0506	Female	60.74	Her2	High
+MB-0507	Female	58.71	LumA	Moderate
+MB-0508	Female	42.68	Normal	Low
+MB-0509	Female	41.48	Basal	Low
+MB-0510	Female	71.84	Normal	Moderate
+MB-0511	Female	59.84	LumA	Moderate
+MB-0512	Female	56.74	LumA	Moderate
+MB-0513	Female	73.39	LumA	High
+MB-0514	Female	42.89	LumB	High
+MB-0516	Female	62.81	Basal	High
+MB-0517	Female	47.92	LumA	Moderate
+MB-0519	Female	61.99	claudin-low	Moderate
+MB-0521	Female	52.2	LumA	High
+MB-0522	Female	54.08	Her2	Low
+MB-0524	Female	40.65	Normal	Moderate
+MB-0525	Female	48.47	Basal	High
+MB-0526	Female	72.18	LumB	High
+MB-0527	Female	73.22	claudin-low	Moderate
+MB-0528	Female	53.64	LumA	Moderate
+MB-0529	Female	67.46	LumA	High
+MB-0531	Female	60.12	Normal	
+MB-0532	Female	59.07	LumB	High
+MB-0534	Female	51.56	claudin-low	Low
+MB-0535	Female	46.66	LumA	Low
+MB-0536	Female	67.88	LumB	High
+MB-0537	Female	59.8	claudin-low	
+MB-0538	Female	61.89	LumA	High
+MB-0539	Female	64.21	Basal	Low
+MB-0540	Female	66.11	claudin-low	High
+MB-0541	Female	38.86	LumA	High
+MB-0542	Female	39.3	Normal	Moderate
+MB-0543	Female	45.9	Basal	High
+MB-0544	Female	74.46	LumB	Low
+MB-0545	Female	83.92	Normal	Moderate
+MB-0546	Female	51.45	Normal	High
+MB-0547	Female	66.73		
+MB-0549	Female	76.84	LumB	High
+MB-0550	Female	60.12	LumB	High
+MB-0551	Female	76.32	Normal	
+MB-0552	Female	61.53	Her2	
+MB-0553	Female	86.99	LumA	Moderate
+MB-0554	Female	82.35	LumA	Moderate
+MB-0558	Female	69.88	claudin-low	
+MB-0559	Female	47.71	LumA	High
+MB-0564	Female	48.39	Normal	Moderate
+MB-0568	Female	61.28	LumA	Moderate
+MB-0569	Female	74.96	LumB	High
+MB-0570	Female	68.99	LumB	High
+MB-0571	Female	61.79	LumA	Moderate
+MB-0573	Female	76.22	claudin-low	Moderate
+MB-0574	Female	71.21	LumA	High
+MB-0575	Female	48.1	LumA	High
+MB-0576	Female	68.47	LumB	Moderate
+MB-0577	Female	51.42	LumB	Low
+MB-0578	Female	59.64	Normal	Low
+MB-0579	Female	70.53	LumB	Moderate
+MB-0580	Female	33.8	LumA	Moderate
+MB-0581	Female	96.29	Basal	Moderate
+MB-0582	Female	84.76	Basal	High
+MB-0583	Female	75.67	LumA	High
+MB-0584	Female	41.31	LumB	High
+MB-0585	Female	76.72	LumB	High
+MB-0586	Female	77.99	LumA	Low
+MB-0587	Female	50.41	LumA	Low
+MB-0588	Female	76.35	Normal	High
+MB-0589	Female	59.96	LumB	Moderate
+MB-0590	Female	60.27	LumB	High
+MB-0591	Female	84	LumB	High
+MB-0592	Female	74.94	LumB	Low
+MB-0593	Female	62.34	Her2	High
+MB-0594	Female	77.96	LumB	High
+MB-0596	Female	77.48	LumA	High
+MB-0597	Female	64.55	Normal	High
+MB-0598	Female	77.48	LumB	High
+MB-0599	Female	46.85	LumA	Moderate
+MB-0600	Female	70.5	LumA	Moderate
+MB-0601	Female	32.99	LumB	Moderate
+MB-0603	Female	79.52	LumA	High
+MB-0605	Female	58.08	LumA	High
+MB-0606	Female	83.19	LumB	Moderate
+MB-0607	Female	53.1	LumA	Moderate
+MB-0608	Female	76.81	claudin-low	High
+MB-0609	Female	51.15	LumA	High
+MB-0610	Female	71.3	claudin-low	High
+MB-0611	Female	75.65	LumB	Low
+MB-0613	Female	60.2	claudin-low	Moderate
+MB-0614	Female	48.99	LumA	Moderate
+MB-0615	Female	38.75	Normal	
+MB-0616	Female	75.98	LumB	High
+MB-0617	Female	72.14	claudin-low	Low
+MB-0618	Female	63.86	LumB	Moderate
+MB-0619	Female	38.9	Normal	Moderate
+MB-0620	Female	62.97	claudin-low	
+MB-0621	Female	70.04	LumA	High
+MB-0623	Female	66.52	Normal	Low
+MB-0624	Female	64.28	LumA	High
+MB-0626	Female	61.11	LumB	High
+MB-0627	Female	54.1	claudin-low	Moderate
+MB-0628	Female	63.98	Normal	Moderate
+MB-0630	Female	38.35	LumB	High
+MB-0631	Female	84.41	LumA	Moderate
+MB-0632	Female	51.92	LumA	Moderate
+MB-0634	Female	55.99	claudin-low	Moderate
+MB-0635	Female	76.5	claudin-low	Moderate
+MB-0636	Female	26.36	LumA	High
+MB-0637	Female	75.71	LumB	High
+MB-0638	Female	66.95	Normal	Low
+MB-0639	Female	50.39	Basal	High
+MB-0640	Female	66.09	Normal	High
+MB-0641	Female	56.34	claudin-low	Moderate
+MB-0642	Female	79.12	LumA	High
+MB-0643	Female	73.46	Her2	High
+MB-0644	Female	71.06	claudin-low	High
+MB-0646	Female	67.06	LumB	High
+MB-0649	Female	60.62	LumA	Moderate
+MB-0650	Female	79.48	LumA	High
+MB-0652	Female	85.12	Her2	Moderate
+MB-0653	Female	69.95	Her2	Moderate
+MB-0654	Female	82.5	LumA	Moderate
+MB-0655	Female	69.73	Normal	Moderate
+MB-0656	Female	35.9	claudin-low	High
+MB-0657	Female	58.65	claudin-low	Moderate
+MB-0658	Female	60.89	claudin-low	High
+MB-0659	Female	82.87	Normal	Moderate
+MB-0660	Female	52.43	Her2	High
+MB-0661	Female	78.78	LumA	High
+MB-0662	Female	50.94	Normal	High
+MB-0663	Female	57.76	Her2	High
+MB-0664	Female	78.27	Basal	High
+MB-0666	Female	61.31	LumA	High
+MB-0667	Female	76.24	LumB	High
+MB-0869	Female	58.83	Basal	High
+MB-0872	Female	82.34	Normal	
+MB-0874	Female	59.22	Basal	High
+MB-0876	Female	54.85	claudin-low	Moderate
+MB-0877	Female	79.41	LumB	High
+MB-0880	Female	73.64	LumA	Moderate
+MB-0882	Female	73.39	LumB	Moderate
+MB-0884	Female	56.47	LumB	Moderate
+MB-0885	Female	52.21	claudin-low	Moderate
+MB-0891	Female	83.68	LumA	Moderate
+MB-0893	Female	57.41	claudin-low	Moderate
+MB-0895	Female	79.61	LumB	High
+MB-0897	Female	41.32	Normal	Moderate
+MB-0899	Female	50.62	LumA	Moderate
+MB-0901	Female	68.19	Basal	High
+MB-0904	Female	83.01	LumA	Moderate
+MB-0906	Female	70.6	claudin-low	High
+MB-0907	Female	72.14	claudin-low	Low
+MB-2513	Female	57.96	LumA	High
+MB-2517	Female	60.29	Her2	Moderate
+MB-2536	Female	54.11	LumA	Moderate
+MB-2556	Female	62.59	claudin-low	Moderate
+MB-2564	Female	52.98	LumA	High
+MB-2610	Female	58.99	LumA	Low
+MB-2613	Female	59.63	LumB	High
+MB-2614	Female	43.72	LumA	High
+MB-2616	Female	65.07	claudin-low	Moderate
+MB-2617	Female	63.3	LumB	High
+MB-2618	Female	66.22	LumB	High
+MB-2624	Female	53.53	LumA	Moderate
+MB-2626	Female	62.54	LumB	High
+MB-2629	Female	61.22	LumB	Moderate
+MB-2632	Female	36.52	Her2	High
+MB-2634	Female	70.69	LumB	High
+MB-2642	Female	30.67	LumB	Moderate
+MB-2643	Female	34.2	claudin-low	Low
+MB-2645	Female	69.45	Basal	Moderate
+MB-2669	Female	62.56	LumA	Moderate
+MB-2686	Female	68.76	LumB	High
+MB-2705	Female	61.78	LumB	High
+MB-2708	Female	66.36	LumB	Moderate
+MB-2711	Female	48.07	LumA	Moderate
+MB-2712	Female	54.59	LumA	
+MB-2718	Female	47.94	Basal	High
+MB-2721	Female	44.82	LumA	High
+MB-2724	Female	60.59	claudin-low	
+MB-2725	Female	44.88	LumA	Moderate
+MB-2728	Female	28.62	LumB	High
+MB-2730	Female	61.99	LumB	High
+MB-2735	Female	49.94	LumB	High
+MB-2742	Female	48.25	Her2	High
+MB-2744	Female	45.57	Normal	
+MB-2745	Female	46.85	LumA	High
+MB-2747	Female	68.23	LumA	High
+MB-2749	Female	60.13	LumA	Moderate
+MB-2750	Female	47.48	LumA	Moderate
+MB-2752	Female	51.36	LumA	Moderate
+MB-2753	Female	30.95	Basal	High
+MB-2754	Female	66.11	Normal	Moderate
+MB-2758	Female	38.16	claudin-low	Low
+MB-2760	Female	63.1	LumB	Moderate
+MB-2763	Female	70.32	LumB	Moderate
+MB-2764	Female	57.48	claudin-low	Low
+MB-2765	Female	65.79	claudin-low	Moderate
+MB-2767	Female	53.11	LumB	High
+MB-2769	Female	59.9	LumB	High
+MB-2770	Female	60.32	LumA	
+MB-2771	Female	56.79	Basal	Low
+MB-2772	Female	54.4	LumB	Moderate
+MB-2774	Female	66.06	LumB	Moderate
+MB-2778	Female	62.76	NC	Low
+MB-2779	Female	36.8	LumA	High
+MB-2781	Female	64.32	LumB	Moderate
+MB-2786	Female	62.36	LumA	High
+MB-2790	Female	47.03	LumA	Moderate
+MB-2791	Female	40.79	LumA	High
+MB-2792	Female	50.38	Her2	Low
+MB-2793	Female	67.62	LumB	High
+MB-2795	Female	42.07	claudin-low	Moderate
+MB-2796	Female	57.94	claudin-low	Moderate
+MB-2797	Female	50.07	LumA	Moderate
+MB-2801	Female	70.35	LumA	Moderate
+MB-2803	Female	63.01	LumB	High
+MB-2814	Female	65.25	LumB	Moderate
+MB-2815	Female	64.25	Normal	Low
+MB-2819	Female	61.95	LumA	High
+MB-2820	Female	40.06	LumA	Moderate
+MB-2821	Female	57.39	claudin-low	Moderate
+MB-2823	Female	35.97	claudin-low	
+MB-2827	Female	36.5	Basal	Moderate
+MB-2833	Female	42.9	claudin-low	High
+MB-2834	Female	56.85	Her2	High
+MB-2835	Female	59.84	LumA	Moderate
+MB-2838	Female	67.12	LumA	High
+MB-2840	Female	60.48	LumA	Moderate
+MB-2842	Female	58.48	Basal	High
+MB-2843	Female	61.08	LumA	Moderate
+MB-2844	Female	60.76	LumB	High
+MB-2845	Female	55.8	claudin-low	Moderate
+MB-2846	Female	58.85	Basal	
+MB-2847	Female	65.04	Her2	High
+MB-2848	Female	60.11	LumA	Moderate
+MB-2849	Female	60.65	Basal	Moderate
+MB-2850	Female	31.48	claudin-low	Moderate
+MB-2851	Female	58.69	LumA	High
+MB-2853	Female	36.25	LumB	Moderate
+MB-2854	Female	61.53	LumA	High
+MB-2857	Female	45.3	claudin-low	Moderate
+MB-2858	Female	63.94	LumB	Moderate
+MB-2863	Female	59.58	LumA	Moderate
+MB-2867	Female	47.1	LumA	High
+MB-2895	Female	66.84	claudin-low	Low
+MB-2896	Female	68.18	claudin-low	Moderate
+MB-2900	Female	59.29	Normal	Low
+MB-2901	Female	49.83	LumB	High
+MB-2904	Female	34.83	claudin-low	High
+MB-2912	Female	59.6	Basal	High
+MB-2916	Female	48.93	LumA	High
+MB-2917	Female	33.9	Basal	High
+MB-2919	Female	59.13	LumB	Low
+MB-2922	Female	45.74	Her2	High
+MB-2923	Female	37.01	Her2	
+MB-2927	Female	58.14	LumA	
+MB-2929	Female	53.31	Her2	
+MB-2931	Female	46.9	LumB	
+MB-2932	Female	63.1	LumB	
+MB-2933	Female	44.08	LumA	High
+MB-2939	Female	70.19	LumB	
+MB-2944	Female	66.97	LumA	
+MB-2947	Female	36.47	LumA	Moderate
+MB-2951	Female	39.07	LumA	High
+MB-2952	Female	52.67	LumA	High
+MB-2953	Female	43.08	LumB	High
+MB-2954	Female	69.79	LumB	Moderate
+MB-2957	Female	31.02	claudin-low	High
+MB-2960	Female	69.67	LumA	Moderate
+MB-2963	Female	53.99	claudin-low	Moderate
+MB-2964	Female	69.48	Her2	Moderate
+MB-2966	Female	50.3	LumA	Moderate
+MB-2969	Female	66.86	LumA	High
+MB-2970	Female	46.49	LumA	High
+MB-2971	Female	69.6	LumA	Moderate
+MB-2977	Female	40.02	LumA	High
+MB-2983	Female	56.26	LumB	Moderate
+MB-2984	Female	64.04	LumB	Moderate
+MB-2990	Female	48.47	LumA	Low
+MB-2993	Female	63.65	claudin-low	Low
+MB-2994	Female	46.7	LumA	Moderate
+MB-2996	Female	58.1	LumA	High
+MB-2999	Female	61.42	LumA	Moderate
+MB-3001	Female	50.45	claudin-low	High
+MB-3002	Female	62.32	LumA	High
+MB-3005	Female	45.75	LumA	Moderate
+MB-3006	Female	60.09	claudin-low	Moderate
+MB-3007	Female	48.48	LumB	Moderate
+MB-3008	Female	51.94	LumA	Moderate
+MB-3013	Female	50.37	claudin-low	Moderate
+MB-3014	Female	39.7	Basal	High
+MB-3016	Female	56.83	LumB	High
+MB-3021	Female	63.08	LumA	Moderate
+MB-3025	Female	37.89	Her2	High
+MB-3026	Female	49.92	LumA	High
+MB-3028	Female	60.93	LumB	High
+MB-3031	Female	46.76	Her2	High
+MB-3032	Female	50.01	LumA	High
+MB-3033	Female	69.07	LumA	High
+MB-3035	Female	54.64	LumA	High
+MB-3037	Female	53.19	LumA	High
+MB-3046	Female	67.2	Basal	Moderate
+MB-3049	Female	57.17	LumA	Moderate
+MB-3050	Female	59.53	LumB	Moderate
+MB-3057	Female	55.3	Basal	High
+MB-3058	Female	47.74	Basal	Moderate
+MB-3060	Female	65.69	LumB	Moderate
+MB-3062	Female	62.87	claudin-low	
+MB-3063	Female	43.51	Basal	High
+MB-3064	Female	46.7	LumA	High
+MB-3067	Female	60.29	claudin-low	High
+MB-3079	Female	50.54	LumA	High
+MB-3083	Female	68.5	LumB	High
+MB-3085	Female	43.68	Normal	Moderate
+MB-3088	Female	65.58	LumA	High
+MB-3092	Female	56.73	LumB	High
+MB-3102	Female	60.34	LumA	High
+MB-3103	Female	58.55	LumB	High
+MB-3104	Female	28.96	LumA	Moderate
+MB-3105	Female	48.34	LumA	High
+MB-3110	Female	61.07	LumA	High
+MB-3121	Female	63.06	LumA	High
+MB-3122	Female	62.39	Her2	High
+MB-3123	Female	50.26	Basal	Moderate
+MB-3153	Female	42.17	Basal	
+MB-3165	Female	59.78	Basal	Moderate
+MB-3167	Female	66.76	LumA	Moderate
+MB-3171	Female	54.95	LumA	Moderate
+MB-3181	Female	43.6	LumB	High
+MB-3211	Female	58.31	Basal	High
+MB-3218	Female	44.94	Basal	High
+MB-3222	Female	63.03	LumA	Moderate
+MB-3228	Female	58.31	LumA	High
+MB-3235	Female	50.66	LumB	Moderate
+MB-3252	Female	41.4	LumA	
+MB-3253	Female	56.81	LumB	Moderate
+MB-3254	Female	50.21	LumA	High
+MB-3266	Female	52.91	LumB	Low
+MB-3271	Female	59.43	claudin-low	High
+MB-3272	Female	63.53	LumB	High
+MB-3275	Female	45	LumB	Moderate
+MB-3277	Female	29.92	Basal	High
+MB-3292	Female	60.04	claudin-low	Moderate
+MB-3295	Female	60.42	Normal	Low
+MB-3297	Female	42.72	Basal	Low
+MB-3298	Female	48.75	LumA	High
+MB-3300	Female	64.99	LumB	Moderate
+MB-3301	Female	49.5	LumB	
+MB-3303	Female	63.96	LumB	High
+MB-3328	Female	69.65	LumA	High
+MB-3329	Female	56.03	Her2	Moderate
+MB-3341	Female	62.96	LumA	High
+MB-3344	Female	33.76	LumA	Moderate
+MB-3350	Female	62.62	LumB	Moderate
+MB-3351	Female	39.4	LumA	High
+MB-3355	Female	48.53	Her2	High
+MB-3357	Female	47.75	LumB	High
+MB-3360	Female	48.48	LumB	High
+MB-3361	Female	57.31	LumB	High
+MB-3363	Female	56.42	Basal	High
+MB-3365	Female	51.18	LumA	High
+MB-3367	Female	65.62	claudin-low	High
+MB-3371	Female	66.15	LumB	High
+MB-3378	Female	65.5	LumA	High
+MB-3379	Female	60.99	LumA	Moderate
+MB-3381	Female	53.36	LumA	Low
+MB-3382	Female	61.26	LumB	High
+MB-3383	Female	38.49	claudin-low	Moderate
+MB-3386	Female	40.06	Her2	High
+MB-3388	Female	59.3	LumB	High
+MB-3389	Female	63.34	LumB	High
+MB-3395	Female	52.45	claudin-low	High
+MB-3396	Female	59.29	Basal	High
+MB-3402	Female	41.17	LumB	High
+MB-3403	Female	50.92	LumA	Moderate
+MB-3412	Female	55.28	LumA	High
+MB-3417	Female	59.16	LumB	
+MB-3429	Female	49.08	Normal	Moderate
+MB-3430	Female	68.86	LumA	High
+MB-3435	Female	37.05	Her2	High
+MB-3436	Female	38.2	LumB	High
+MB-3437	Female	70.52	LumB	Moderate
+MB-3439	Female	43.67	LumA	Moderate
+MB-3450	Female	51.52	LumA	High
+MB-3452	Female	64.04	Normal	High
+MB-3453	Female	51.36	Basal	High
+MB-3459	Female	57.66	claudin-low	High
+MB-3462	Female	40.92	LumA	Moderate
+MB-3466	Female	55.3	Her2	High
+MB-3467	Female	21.93	Her2	High
+MB-3470	Female	56.4	Her2	High
+MB-3476	Female	68.59	claudin-low	High
+MB-3479	Female	60.3	claudin-low	Moderate
+MB-3487	Female	43.58	LumB	High
+MB-3488	Female	41.1	Her2	High
+MB-3490	Female	45.74	LumB	High
+MB-3492	Female	62.09	LumB	Moderate
+MB-3497	Female	53.5	Her2	High
+MB-3500	Female	66.91	Basal	Moderate
+MB-3502	Female	50.79	Basal	Moderate
+MB-3506	Female	39.28	LumB	High
+MB-3510	Female	67.6	LumA	High
+MB-3525	Female	65.56	LumB	High
+MB-3526	Female	60.3	Normal	Low
+MB-3528	Female	71.03	Her2	
+MB-3530	Female	70.94	Her2	
+MB-3536	Female	48.12	Normal	
+MB-3545	Female	49.84	LumA	Moderate
+MB-3547	Female	68.13	LumA	
+MB-3548	Female	66.85	LumA	High
+MB-3556	Female	51.76	Her2	High
+MB-3567	Female	55.95	claudin-low	High
+MB-3576	Female	53.04	Her2	High
+MB-3582	Female	63.97	claudin-low	High
+MB-3600	Female	60.15	LumB	High
+MB-3606	Female	68.61	Her2	High
+MB-3614	Female	63.95	LumB	Moderate
+MB-3702	Female	37.16	claudin-low	Moderate
+MB-3706	Female	55.71	Basal	High
+MB-3707	Female	70.77	claudin-low	High
+MB-3711	Female	41.52	LumA	High
+MB-3748	Female	51.01	LumA	Moderate
+MB-3752	Female	49.98	claudin-low	High
+MB-3754	Female	57.01	LumB	Moderate
+MB-3781	Female	48.16	LumA	High
+MB-3797	Female	68.72	LumA	High
+MB-3823	Female	40.78	LumA	Moderate
+MB-3824	Female	49.45	LumB	High
+MB-3838	Female	60.45	LumB	High
+MB-3840	Female	53.89	LumB	High
+MB-3842	Female	54.6	LumB	High
+MB-3850	Female	65.89	LumA	Moderate
+MB-3852	Female	43.56	LumA	High
+MB-3854	Female	63.82	LumA	High
+MB-3865	Female	49.37	claudin-low	Moderate
+MB-3866	Female	54.29	Her2	High
+MB-3871	Female	62.03	LumA	High
+MB-3874	Female	35.5	LumA	Moderate
+MB-3978	Female	57.91	Her2	
+MB-4000	Female	76.96	LumA	High
+MB-4001	Female	74.51	LumA	High
+MB-4003	Female	70.31	Her2	High
+MB-4004	Female	61.16	LumB	High
+MB-4005	Female	66.37	claudin-low	Moderate
+MB-4008	Female	64.91	LumB	Moderate
+MB-4010	Female	73.15	Her2	Low
+MB-4011	Female	72.36	LumA	Moderate
+MB-4012	Female	63.23	Her2	High
+MB-4015	Female	76.13	Her2	Moderate
+MB-4017	Female	76.17	LumB	High
+MB-4018	Female	71.32	LumA	Moderate
+MB-4024	Female	56.14	Basal	High
+MB-4033	Female	82.17	LumA	High
+MB-4046	Female	59.24	Her2	Moderate
+MB-4059	Female	50.23	Normal	High
+MB-4079	Female	63.17	Her2	High
+MB-4091	Female	74.45	LumA	Moderate
+MB-4098	Female	68.55	Her2	High
+MB-4119	Female	65.46	Her2	Moderate
+MB-4120	Female	56.19	LumA	High
+MB-4126	Female	73.2	Her2	Moderate
+MB-4127	Female	54.35	Her2	High
+MB-4139	Female	63.05	LumB	High
+MB-4140	Female	71.17	LumA	High
+MB-4141	Female	58.32	Her2	Low
+MB-4145	Female	60.33	Her2	High
+MB-4146	Female	43.06	Basal	Moderate
+MB-4148	Female	57.85	LumB	Moderate
+MB-4154	Female	54.22	LumB	Moderate
+MB-4171	Female	64.21	Her2	High
+MB-4173	Female	74.31	LumA	Moderate
+MB-4189	Female	60.99	Her2	High
+MB-4212	Female	45.5	LumA	Low
+MB-4213	Female	67.02	LumB	High
+MB-4222	Female	58.8	Her2	High
+MB-4224	Female	72.39	NC	High
+MB-4230	Female	75.87	LumA	Moderate
+MB-4233	Female	54.01	LumB	Moderate
+MB-4234	Female	68.25	LumA	Moderate
+MB-4235	Female	67.46	Basal	Moderate
+MB-4236	Female	73.91	Her2	High
+MB-4250	Female	80.81	LumA	Moderate
+MB-4254	Female	68.7	Basal	High
+MB-4264	Female	72.17	LumA	Moderate
+MB-4266	Female	28.04	LumA	High
+MB-4270	Female	37.85	Her2	
+MB-4274	Female	74.32	LumB	High
+MB-4276	Female	55.07	Her2	High
+MB-4278	Female	68.32	Her2	Moderate
+MB-4281	Female	60	Her2	Moderate
+MB-4282	Female	49.61	LumA	High
+MB-4283	Female	55.62	LumA	Moderate
+MB-4289	Female	65.49	Her2	Moderate
+MB-4292	Female	58.8	LumA	Moderate
+MB-4293	Female	54.16	LumA	Moderate
+MB-4298	Female	70.24	LumB	Moderate
+MB-4300	Female	70.58	Her2	Moderate
+MB-4303	Female	66.91	Basal	Moderate
+MB-4306	Female	69.19	LumA	High
+MB-4310	Female	76.51	LumA	High
+MB-4313	Female	58.02	LumA	Moderate
+MB-4317	Female	51.93	Her2	Moderate
+MB-4318	Female	72.44	LumB	Moderate
+MB-4322	Female	63.39	LumA	High
+MB-4323	Female	80.04	LumA	High
+MB-4324	Female	61.22	Her2	Moderate
+MB-4328	Female	64.12	LumA	Low
+MB-4329	Female	70.75	LumA	Moderate
+MB-4331	Female	63.34	Her2	Moderate
+MB-4332	Female	34.36	Basal	High
+MB-4333	Female	64.5	LumA	Moderate
+MB-4339	Female	74.98	LumB	High
+MB-4341	Female	35.14	Her2	Moderate
+MB-4342	Female	73.2	LumA	Moderate
+MB-4343	Female	68.09	Her2	Moderate
+MB-4348	Female	61.57	Her2	Moderate
+MB-4350	Female	35.64	Her2	Moderate
+MB-4351	Female	70.27	Her2	Moderate
+MB-4353	Female	59.23	LumB	Moderate
+MB-4354	Female	55.01	Her2	Moderate
+MB-4357	Female	77.12	LumA	Moderate
+MB-4360	Female	59.16	Her2	Moderate
+MB-4362	Female	50.08	Normal	Low
+MB-4368	Female	74.6	LumA	High
+MB-4374	Female	77.51	LumA	Moderate
+MB-4375	Female	40.04	Normal	Moderate
+MB-4381	Female	59.75	Normal	High
+MB-4390	Female	68.49	LumA	High
+MB-4395	Female	45.21	Her2	High
+MB-4407	Female	44.4	Basal	Moderate
+MB-4408	Female	71.66	Basal	High
+MB-4416	Female	44.89	claudin-low	Moderate
+MB-4417	Female	68.16	Basal	Moderate
+MB-4418	Female	56.11	LumA	High
+MB-4421	Female	69.01	LumA	High
+MB-4426	Female	70.84	Basal	Moderate
+MB-4434	Female	74.84	Her2	Moderate
+MB-4442	Female	47.29	LumA	High
+MB-4484	Female	66.23	Normal	High
+MB-4529	Female	61.21	LumA	Low
+MB-4548	Female	50.42	Her2	Moderate
+MB-4557	Female	51.25	LumA	High
+MB-4564	Female	74.67	LumA	High
+MB-4578	Female	72.74	LumA	High
+MB-4591	Female	71.93	LumB	High
+MB-4593	Female	48.44	LumA	Moderate
+MB-4598	Female	67.92	LumB	Moderate
+MB-4599	Female	63.83	LumA	High
+MB-4601	Female	39.14	Basal	Low
+MB-4602	Female	58.38	LumB	Moderate
+MB-4603	Female	42.79	Normal	Moderate
+MB-4607	Female	55.42	LumA	Moderate
+MB-4616	Female	71.47	LumA	High
+MB-4618	Female	40.05	LumB	High
+MB-4621	Female	39.51	Basal	Low
+MB-4622	Female	40.83	claudin-low	High
+MB-4623	Female	61.88	LumA	High
+MB-4626	Female	64.61	Her2	High
+MB-4627	Female	55.65	LumA	Moderate
+MB-4630	Female	67.48	LumB	Moderate
+MB-4633	Female	67.03	LumA	Moderate
+MB-4634	Female	66.37	LumA	Moderate
+MB-4639	Female	71.17	LumB	High
+MB-4640	Female	61.59	Her2	Moderate
+MB-4641	Female	64.93	LumA	Moderate
+MB-4642	Female	66.27	LumB	High
+MB-4643	Female	78.21	Her2	Low
+MB-4644	Female	59.13	LumB	High
+MB-4648	Female	75.19	LumB	High
+MB-4649	Female	61.67	LumB	High
+MB-4651	Female	69.96	LumB	High
+MB-4653	Female	44.5	Normal	Low
+MB-4654	Female	80.82	LumB	
+MB-4655	Female	64.01	LumA	Moderate
+MB-4660	Female	37.53	Basal	High
+MB-4661	Female	81.11	LumA	Moderate
+MB-4663	Female	61.97	Basal	Moderate
+MB-4665	Female	54.27	LumA	High
+MB-4666	Female	57.98	LumA	Moderate
+MB-4667	Female	65.58	Her2	High
+MB-4669	Female	68.82	LumB	Low
+MB-4670	Female	61	LumA	Moderate
+MB-4671	Female	72.48	LumB	High
+MB-4672	Female	58.78	LumA	Moderate
+MB-4673	Female	63.27	LumB	Moderate
+MB-4674	Female	75.26	LumA	High
+MB-4675	Female	59.23	LumA	Moderate
+MB-4679	Female	64.11	Basal	Low
+MB-4681	Female	60.66	LumA	Moderate
+MB-4682	Female	65.5	LumA	Moderate
+MB-4685	Female	73.6	LumB	High
+MB-4686	Female	53.03	LumA	Moderate
+MB-4687	Female	81.98	LumA	Moderate
+MB-4688	Female	71.17	LumB	High
+MB-4691	Female	49.76	LumA	Moderate
+MB-4692	Female	58.49	LumA	High
+MB-4694	Female	76.06	Basal	High
+MB-4695	Female	61.12	Normal	Low
+MB-4696	Female	49.98	claudin-low	Low
+MB-4697	Female	79.01	NC	High
+MB-4698	Female	59.18	LumA	High
+MB-4701	Female	47.62	LumA	High
+MB-4702	Female	52.13	LumB	High
+MB-4704	Female	67.79	LumA	Moderate
+MB-4705	Female	63.58	LumA	Low
+MB-4706	Female	75.48	LumA	High
+MB-4707	Female	59.85	Basal	Moderate
+MB-4708	Female	63.03	LumA	Moderate
+MB-4709	Female	49.02	LumA	Moderate
+MB-4710	Female	77.12	LumA	Moderate
+MB-4711	Female	56.07	claudin-low	Low
+MB-4712	Female	46.59	Normal	High
+MB-4714	Female	64.68	Basal	High
+MB-4715	Female	67.8	Basal	High
+MB-4716	Female	52.98	LumA	High
+MB-4717	Female	43.51	Basal	High
+MB-4718	Female	44.27	Normal	Moderate
+MB-4719	Female	67.27	LumA	High
+MB-4721	Female	66.39	LumA	Moderate
+MB-4722	Female	64.02	LumA	High
+MB-4723	Female	64.76	LumB	Moderate
+MB-4724	Female	60.44	Her2	High
+MB-4725	Female	65.83	Her2	Moderate
+MB-4729	Female	75.41	LumA	Moderate
+MB-4730	Female	51.29	LumA	High
+MB-4731	Female	49.43	Her2	High
+MB-4732	Female	26.72	Basal	High
+MB-4733	Female	56.27	claudin-low	Moderate
+MB-4735	Female	54.18	LumA	Moderate
+MB-4737	Female	52.29	LumB	Moderate
+MB-4738	Female	42.27	Normal	Low
+MB-4739	Female	56.08	LumA	High
+MB-4741	Female	53.02	LumB	High
+MB-4742	Female	76.42	LumA	Moderate
+MB-4743	Female	52.61	Normal	Moderate
+MB-4744	Female	64.21	LumB	High
+MB-4745	Female	50.08	Her2	Moderate
+MB-4746	Female	38.1	Normal	Low
+MB-4749	Female	70.57	LumA	Moderate
+MB-4750	Female	73.21	LumB	Low
+MB-4752	Female	63.7	LumA	High
+MB-4757	Female	38.93	Basal	High
+MB-4758	Female	45.77	Basal	Moderate
+MB-4760	Female	48.41	LumA	Moderate
+MB-4762	Female	67.82	LumA	High
+MB-4763	Female	44.07	Her2	Moderate
+MB-4764	Female	57.95	LumA	Moderate
+MB-4767	Female	74.86	LumB	High
+MB-4769	Female	65.86	Basal	High
+MB-4770	Female	70.22	Her2	High
+MB-4771	Female	47.86	LumA	Moderate
+MB-4778	Female	78.62	LumA	Moderate
+MB-4779	Female	53.39	LumA	Moderate
+MB-4782	Female	43.85	Normal	
+MB-4784	Female	63.35	Normal	Moderate
+MB-4785	Female	75.46	LumA	High
+MB-4787	Female	68.85	LumA	Moderate
+MB-4790	Female	43.73	LumA	Moderate
+MB-4791	Female	83.49	LumB	Moderate
+MB-4792	Female	49.92	Basal	Low
+MB-4793	Female	72.49	Basal	High
+MB-4794	Female	89	LumA	High
+MB-4796	Female	53.18	LumB	High
+MB-4797	Female	81.06	LumA	High
+MB-4798	Female	44.51	Normal	High
+MB-4800	Female	61.3	LumA	Moderate
+MB-4801	Female	65.83	LumA	Moderate
+MB-4802	Female	71.67	LumB	Moderate
+MB-4805	Female	45.39	LumA	Moderate
+MB-4806	Female	49.77	LumA	Moderate
+MB-4809	Female	43.77	Basal	High
+MB-4814	Female	39.92	Normal	Moderate
+MB-4818	Female	75.74	LumB	High
+MB-4820	Female	67.19	LumA	High
+MB-4822	Female	76.88	LumA	Moderate
+MB-4823	Female	64.15	Her2	
+MB-4825	Female	65.93	LumA	Moderate
+MB-4827	Female	78.54	LumA	High
+MB-4828	Female	78.87	LumB	High
+MB-4829	Female	83.27	LumB	Moderate
+MB-4832	Female	45.44	LumA	Moderate
+MB-4834	Female	49.61	LumB	High
+MB-4836	Female	55.66	Her2	Moderate
+MB-4838	Female	74.39	LumB	High
+MB-4839	Female	67.26	LumB	Moderate
+MB-4843	Female	54.35	LumA	Moderate
+MB-4845	Female	86.75	LumA	Moderate
+MB-4846	Female	63.07	LumB	Low
+MB-4849	Female	81.52	LumA	Moderate
+MB-4851	Female	73.95	LumA	Moderate
+MB-4853	Female	62.35	LumA	Moderate
+MB-4855	Female	74.8	LumA	High
+MB-4858	Female	74.56	LumA	High
+MB-4859	Female	74.29	claudin-low	Low
+MB-4860	Female	44.95	LumA	Low
+MB-4862	Female	64.32	LumB	High
+MB-4865	Female	50.7	claudin-low	Low
+MB-4866	Female	43.86	LumA	High
+MB-4867	Female	47.03	LumA	Moderate
+MB-4869	Female	67.12	LumA	High
+MB-4870	Female	57.33	LumA	Low
+MB-4871	Female	74.53	Normal	High
+MB-4872	Female	58.69	LumA	Moderate
+MB-4873	Female	64.47	LumB	Moderate
+MB-4876	Female	42.45	claudin-low	Low
+MB-4878	Female	79.35	LumA	Moderate
+MB-4879	Female	49.34	Her2	High
+MB-4880	Female	69.68	Basal	High
+MB-4881	Female	37.05	Basal	High
+MB-4882	Female	76.71	LumA	Low
+MB-4883	Female	57.93	LumA	Moderate
+MB-4886	Female	43.42	Her2	Moderate
+MB-4887	Female	52.09	Normal	Moderate
+MB-4888	Female	63.95	claudin-low	High
+MB-4893	Female	33.04	claudin-low	Low
+MB-4894	Female	47.71	LumA	Moderate
+MB-4896	Female	41.53	Basal	Low
+MB-4897	Female	40.04	Normal	Low
+MB-4898	Female	63.63	LumA	Moderate
+MB-4899	Female	40.25	LumA	High
+MB-4900	Female	47.61	LumB	High
+MB-4904	Female	64.3	claudin-low	Moderate
+MB-4906	Female	73.03	LumA	Moderate
+MB-4908	Female	69.87	LumB	Moderate
+MB-4911	Female	43.51	Basal	High
+MB-4912	Female	78.19	LumB	High
+MB-4925	Female	76.54	LumB	Moderate
+MB-4928	Female	75.2	Her2	Moderate
+MB-4929	Female	59.49	Her2	Moderate
+MB-4930	Female	62.43	LumB	High
+MB-4931	Female	58.39	claudin-low	High
+MB-4933	Female	50.78	LumA	High
+MB-4934	Female	74.85	LumB	High
+MB-4935	Female	36.35	Her2	Moderate
+MB-4937	Female	41.09	LumB	High
+MB-4938	Female	33.92	Basal	High
+MB-4941	Female	57.32	LumA	Moderate
+MB-4942	Female	60.31	claudin-low	Low
+MB-4944	Female	77.77	LumB	High
+MB-4945	Female	65.53	Basal	Moderate
+MB-4949	Female	69.75	LumB	Moderate
+MB-4950	Female	69.99	LumA	Moderate
+MB-4952	Female	67.15	Her2	Moderate
+MB-4956	Female	69.31	LumB	High
+MB-4957	Female	70.38	LumB	High
+MB-4959	Female	76.93	LumA	Moderate
+MB-4961	Female	56.94	LumA	Moderate
+MB-4962	Female	72.44	LumA	Moderate
+MB-4965	Female	69.93	LumA	Moderate
+MB-4966	Female	55.83	LumB	High
+MB-4967	Female	61.16	LumA	Moderate
+MB-4968	Female	56.03	LumA	High
+MB-4969	Female	76.81	LumA	High
+MB-4970	Female	77.45	LumB	High
+MB-4974	Female	65.16	Basal	Moderate
+MB-4976	Female	73.65	LumA	High
+MB-4977	Female	72.54	LumA	Moderate
+MB-4978	Female	58.89	Normal	Low
+MB-4981	Female	69.67	LumA	High
+MB-4982	Female	62.99	Her2	Moderate
+MB-4986	Female	41	LumA	High
+MB-4987	Female	76.37	LumA	Low
+MB-4991	Female	77.13	LumB	High
+MB-4992	Female	66.47	LumA	High
+MB-4993	Female	33.55	Her2	High
+MB-4994	Female	77.54	LumB	High
+MB-4996	Female	69.65	LumA	Low
+MB-4998	Female	75.27	LumB	High
+MB-4999	Female	44.84	LumA	Moderate
+MB-5001	Female	71.61	LumA	High
+MB-5004	Female	42.84	Her2	High
+MB-5008	Female	65.76	Her2	High
+MB-5011	Female	67.68	LumA	High
+MB-5013	Female	68.56	LumA	High
+MB-5014	Female	69.93	LumB	Moderate
+MB-5015	Female	44.36	LumA	High
+MB-5017	Female	65.86	claudin-low	Moderate
+MB-5018	Female	72.12	LumA	High
+MB-5019	Female	49.88	Normal	Moderate
+MB-5020	Female	62.68	LumA	Moderate
+MB-5022	Female	70.71	Her2	Moderate
+MB-5027	Female	46.95	LumA	Moderate
+MB-5033	Female	63.92	LumB	Moderate
+MB-5035	Female	56.47	LumA	High
+MB-5039	Female	67.7	LumB	High
+MB-5040	Female	72.73	LumB	High
+MB-5041	Female	45.4	claudin-low	Moderate
+MB-5043	Female	70.42	LumA	Moderate
+MB-5044	Female	55.56	LumB	High
+MB-5045	Female	70.11	LumA	High
+MB-5048	Female	44.12	LumA	Moderate
+MB-5049	Female	61.76	LumB	Moderate
+MB-5050	Female	55.04	LumA	Moderate
+MB-5052	Female	76.66	claudin-low	Moderate
+MB-5053	Female	68.21	LumA	Moderate
+MB-5054	Female	52.57	Basal	Low
+MB-5057	Female	39.25	Basal	High
+MB-5058	Female	61.04	Normal	High
+MB-5059	Female	53.69	LumA	High
+MB-5060	Female	75.01	LumB	High
+MB-5061	Female	71.05	LumB	High
+MB-5062	Female	75.55	LumB	High
+MB-5063	Female	41.54	Her2	High
+MB-5064	Female	63.4	LumA	High
+MB-5065	Female	68.66	claudin-low	Moderate
+MB-5066	Female	53.58	LumA	Moderate
+MB-5068	Female	71.19	LumA	High
+MB-5070	Female	47.38	Basal	High
+MB-5072	Female	52.23	Her2	High
+MB-5073	Female	67.87	claudin-low	Moderate
+MB-5074	Female	70.59	LumA	High
+MB-5076	Female	28.05	Basal	High
+MB-5078	Female	56.33	LumB	Moderate
+MB-5079	Female	66.38	LumA	Low
+MB-5081	Female	43.63	Normal	Moderate
+MB-5084	Female	49	LumA	Moderate
+MB-5086	Female	65.41	LumA	Moderate
+MB-5088	Female	72.38	LumA	Moderate
+MB-5092	Female	76.37	LumA	Low
+MB-5093	Female	69.95	Her2	High
+MB-5097	Female	56.33	LumB	High
+MB-5098	Female	61.92	LumA	Moderate
+MB-5100	Female	32.74	claudin-low	Moderate
+MB-5101	Female	67.86	LumB	High
+MB-5102	Female	69.93	Basal	High
+MB-5104	Female	73.81	LumA	Moderate
+MB-5105	Female	63.24	LumA	Low
+MB-5106	Female	59.5	LumA	High
+MB-5107	Female	61.06	LumB	High
+MB-5109	Female	64.94	LumA	High
+MB-5110	Female	59.12	Normal	Moderate
+MB-5113	Female	43.8	Normal	Moderate
+MB-5114	Female	57.87	Basal	Moderate
+MB-5115	Female	40.57	Basal	High
+MB-5116	Female	74.71	LumB	High
+MB-5117	Female	51.09	LumA	Moderate
+MB-5118	Female	72.14	LumA	Moderate
+MB-5119	Female	75.33	LumA	Moderate
+MB-5120	Female	47.24	Her2	High
+MB-5121	Female	72.02	LumB	High
+MB-5122	Female	77.66	LumA	Moderate
+MB-5123	Female	69.72	LumA	High
+MB-5124	Female	83.96	LumB	High
+MB-5126	Female	63.48	Basal	Moderate
+MB-5127	Female	74.98	LumB	Low
+MB-5130	Female	58.61	LumA	Low
+MB-5131	Female	64.08	LumA	Moderate
+MB-5134	Female	46.58	LumA	Moderate
+MB-5135	Female	38.59	Basal	Moderate
+MB-5136	Female	63.22	LumA	Moderate
+MB-5137	Female	36.04	Basal	High
+MB-5138	Female	44.59	Basal	High
+MB-5139	Female	69.16	LumB	High
+MB-5140	Female	77.31	LumB	Moderate
+MB-5143	Female	78.8	LumA	Moderate
+MB-5144	Female	57.14	LumB	High
+MB-5145	Female	61.55	Normal	Moderate
+MB-5147	Female	54.61	LumA	High
+MB-5148	Female	76.72	Her2	Low
+MB-5150	Female	69.29	Normal	Low
+MB-5152	Female	76.19	LumA	High
+MB-5154	Female	31.87	Normal	Low
+MB-5155	Female	51.08	Normal	Moderate
+MB-5157	Female	70.68	Normal	Moderate
+MB-5158	Female	66.53	LumA	High
+MB-5160	Female	68.52	LumB	High
+MB-5161	Female	44.41	Normal	High
+MB-5162	Female	53.38	claudin-low	Low
+MB-5163	Female	69.04	LumA	High
+MB-5164	Female	48.76	Normal	Low
+MB-5166	Female	69.23	LumB	High
+MB-5167	Female	60.46	LumB	Moderate
+MB-5169	Female	62.84	LumB	Moderate
+MB-5171	Female	46.79	Normal	Low
+MB-5172	Female	49.57	Her2	Moderate
+MB-5173	Female	69.05	Basal	High
+MB-5174	Female	54.69	Her2	High
+MB-5175	Female	50.08	claudin-low	Moderate
+MB-5176	Female	53.96	claudin-low	High
+MB-5177	Female	68.53	claudin-low	
+MB-5178	Female	65.26	Normal	Low
+MB-5179	Female	68.6	LumA	Moderate
+MB-5182	Female	78.04	LumA	Moderate
+MB-5183	Female	74.34	LumA	Moderate
+MB-5184	Female	79.76	LumA	Moderate
+MB-5185	Female	61.88	LumA	Moderate
+MB-5186	Female	42.84	LumA	Low
+MB-5188	Female	65.44	Basal	High
+MB-5189	Female	69.24	LumA	Moderate
+MB-5190	Female	53.07	Basal	Low
+MB-5191	Female	54.75	LumA	Moderate
+MB-5193	Female	88.8	LumA	Moderate
+MB-5195	Female	72.16	LumA	Moderate
+MB-5196	Female	52.98	LumA	High
+MB-5197	Female	62.11	LumA	High
+MB-5199	Female	65.35	Basal	Low
+MB-5200	Female	70.23	LumB	Moderate
+MB-5201	Female	73.17	LumA	Moderate
+MB-5204	Female	76.91	LumA	Moderate
+MB-5205	Female	50.24	Basal	High
+MB-5206	Female	67.45	LumA	Moderate
+MB-5208	Female	52.43	Basal	Moderate
+MB-5209	Female	79.17	Basal	Moderate
+MB-5211	Female	68.42	LumB	High
+MB-5212	Female	80.17	LumB	High
+MB-5213	Female	74.98	Her2	High
+MB-5214	Female	66.57	Normal	Low
+MB-5215	Female	74.11	LumB	High
+MB-5218	Female	42.11	LumB	High
+MB-5219	Female	55.77	LumA	Moderate
+MB-5221	Female	63.53	LumA	High
+MB-5222	Female	76.2	claudin-low	Moderate
+MB-5223	Female	42.05	claudin-low	Moderate
+MB-5224	Female	90.23	LumA	High
+MB-5225	Female	68.01	Basal	High
+MB-5226	Female	75.53	LumB	Moderate
+MB-5227	Female	74.46	LumA	High
+MB-5228	Female	72.56	LumB	Moderate
+MB-5229	Female	39.99	Basal	High
+MB-5230	Female	48.17	LumA	Moderate
+MB-5231	Female	61.28	Her2	Moderate
+MB-5232	Female	74.53	Basal	Moderate
+MB-5233	Female	79.59	LumB	Moderate
+MB-5235	Female	59.04	Basal	Moderate
+MB-5236	Female	63.02	Basal	High
+MB-5238	Female	46.03	Normal	Moderate
+MB-5239	Female	69.5	LumB	High
+MB-5240	Female	56.92	LumA	High
+MB-5243	Female	62.79	LumB	High
+MB-5244	Female	69.2	LumB	High
+MB-5251	Female	76.77	LumA	Moderate
+MB-5253	Female	69.59	LumA	Moderate
+MB-5255	Female	58.7	claudin-low	Low
+MB-5256	Female	70.31	LumA	Moderate
+MB-5258	Female	72.77	Basal	High
+MB-5259	Female	41.28	Her2	High
+MB-5260	Female	72.23	LumB	Moderate
+MB-5261	Female	66.12	LumB	High
+MB-5264	Female	46.4	LumA	High
+MB-5266	Female	76.83	LumB	High
+MB-5267	Female	52.77	LumA	Moderate
+MB-5268	Female	47.98	LumA	Moderate
+MB-5270	Female	67.1	LumA	High
+MB-5271	Female	58.25	LumB	High
+MB-5272	Female	40.71	claudin-low	Moderate
+MB-5273	Female	60.33	LumB	High
+MB-5275	Female	72.19	Her2	Moderate
+MB-5277	Female	35.78	Normal	Low
+MB-5278	Female	47.92	Normal	Moderate
+MB-5279	Female	66.55	LumA	High
+MB-5280	Female	45.85	Normal	Low
+MB-5281	Female	55.72	LumA	Moderate
+MB-5284	Female	68.18	LumA	Moderate
+MB-5287	Female	69.46	LumA	Moderate
+MB-5288	Female	70.1	LumB	High
+MB-5289	Female	65.45	LumA	High
+MB-5290	Female	69.42	LumA	High
+MB-5291	Female	67.25	LumB	High
+MB-5292	Female	82.06	LumB	Moderate
+MB-5293	Female	70.86	LumA	High
+MB-5294	Female	31.71	Basal	Moderate
+MB-5295	Female	60.51	Basal	Low
+MB-5296	Female	78.93	claudin-low	Moderate
+MB-5298	Female	49.63	Basal	High
+MB-5299	Female	53.35	Basal	High
+MB-5300	Female	55.53	LumA	Moderate
+MB-5301	Female	64.46	Her2	Moderate
+MB-5302	Female	52.81	Normal	High
+MB-5305	Female	61.88	LumA	High
+MB-5306	Female	58.26	LumA	High
+MB-5308	Female	67.62	Normal	Low
+MB-5310	Female	71.4	LumA	High
+MB-5311	Female	73.01	claudin-low	High
+MB-5312	Female	50.6	Her2	High
+MB-5313	Female	79.12	Her2	Moderate
+MB-5315	Female	52.13	Her2	High
+MB-5317	Female	69.7	LumB	High
+MB-5318	Female	60.96	LumB	Moderate
+MB-5322	Female	66.58	LumA	Moderate
+MB-5323	Female	31.26	claudin-low	Moderate
+MB-5324	Female	64.01	LumA	Moderate
+MB-5325	Female	43.04	claudin-low	Moderate
+MB-5326	Female	79.26	Normal	Moderate
+MB-5327	Female	66.94	Her2	High
+MB-5328	Female	74.57	LumB	High
+MB-5329	Female	64.64	LumA	High
+MB-5330	Female	70.49	LumA	High
+MB-5331	Female	54.69	LumA	Moderate
+MB-5332	Female	68.93	Her2	High
+MB-5334	Female	78.44	LumA	High
+MB-5335	Female	41.81	Basal	High
+MB-5338	Female	61.24	LumB	High
+MB-5339	Female	71.78	NC	High
+MB-5341	Female	56.37	LumB	High
+MB-5345	Female	76.87	Normal	Moderate
+MB-5346	Female	52.09	Basal	High
+MB-5347	Female	56.89	LumB	High
+MB-5348	Female	41.27	claudin-low	High
+MB-5349	Female	72.88	LumA	High
+MB-5350	Female	66.7	claudin-low	High
+MB-5351	Female	47.35	Normal	Moderate
+MB-5358	Female	72.88	LumA	Moderate
+MB-5360	Female	66.39	LumA	High
+MB-5361	Female	76.01	LumA	High
+MB-5364	Female	56.89	Normal	Moderate
+MB-5365	Female	79.29	LumA	High
+MB-5366	Female	75.56	Her2	High
+MB-5368	Female	77.15	Normal	Low
+MB-5369	Female	66.18	LumA	High
+MB-5370	Female	62.55	LumB	Moderate
+MB-5373	Female	67.13	LumB	Low
+MB-5377	Female	35.14	LumB	High
+MB-5378	Female	57.99	Basal	High
+MB-5381	Female	44	Her2	Moderate
+MB-5382	Female	69.27	LumA	High
+MB-5383	Female	83.9	LumA	Moderate
+MB-5384	Female	61.05	LumA	High
+MB-5385	Female	83.32	LumA	Moderate
+MB-5386	Female	65.86	LumB	Low
+MB-5387	Female	45.33	Basal	High
+MB-5388	Female	69.8	LumA	High
+MB-5389	Female	64.76	LumA	High
+MB-5390	Female	37.27	Basal	High
+MB-5392	Female	57.34	claudin-low	High
+MB-5393	Female	82.72	LumB	Moderate
+MB-5394	Female	72.18	Her2	Moderate
+MB-5395	Female	71.51	LumA	High
+MB-5396	Female	61.84	LumB	Moderate
+MB-5397	Female	61.16	LumA	High
+MB-5398	Female	71.01	LumA	High
+MB-5399	Female	73.1	LumA	Low
+MB-5401	Female	75.42	LumA	Moderate
+MB-5402	Female	81.76	LumA	High
+MB-5403	Female	85.94	LumA	High
+MB-5404	Female	81.57	LumA	High
+MB-5405	Female	64.43	claudin-low	High
+MB-5406	Female	80.48	LumB	High
+MB-5407	Female	36.03	LumA	Low
+MB-5408	Female	65.48	claudin-low	Moderate
+MB-5409	Female	51.62	Her2	High
+MB-5410	Female	66.45	LumA	High
+MB-5411	Female	43.61	Her2	High
+MB-5412	Female	51.87	LumA	High
+MB-5413	Female	71.38	LumA	Moderate
+MB-5414	Female	61.14	LumB	High
+MB-5417	Female	45.8	Her2	High
+MB-5418	Female	64.15	LumB	High
+MB-5420	Female	71.49	Basal	Low
+MB-5421	Female	68	Basal	High
+MB-5422	Female	47.14	LumA	Moderate
+MB-5424	Female	66.42	LumA	Moderate
+MB-5425	Female	67.59	LumA	High
+MB-5426	Female	53.69	Basal	Low
+MB-5427	Female	83.68	Basal	Moderate
+MB-5428	Female	55.36	LumA	Low
+MB-5429	Female	86.04	LumA	High
+MB-5431	Female	49.91	claudin-low	Low
+MB-5432	Female	61	LumA	High
+MB-5433	Female	69.37	LumA	High
+MB-5434	Female	71.07	LumB	Low
+MB-5435	Female	77.09	LumB	Moderate
+MB-5440	Female	49.05	claudin-low	High
+MB-5441	Female	90.08	Her2	Moderate
+MB-5442	Female	44.93	Basal	High
+MB-5444	Female	49.58	LumA	Low
+MB-5446	Female	51.25	Her2	Moderate
+MB-5447	Female	68.1	LumB	Low
+MB-5450	Female	38.92	claudin-low	Low
+MB-5451	Female	43.44	LumA	Moderate
+MB-5452	Female	66.2	LumA	Moderate
+MB-5453	Female	36.99	Normal	Low
+MB-5454	Female	55.57	LumB	Moderate
+MB-5455	Female	73.24	LumA	Moderate
+MB-5457	Female	52.57	LumA	Moderate
+MB-5458	Female	54.96	Basal	Low
+MB-5459	Female	64.07	LumB	Moderate
+MB-5460	Female	55.59	Basal	Low
+MB-5463	Female	71.91	LumB	High
+MB-5464	Female	65.58	LumA	Moderate
+MB-5465	Female	69.83	Basal	Low
+MB-5467	Female	36.01	Normal	
+MB-5468	Female	48.1	Basal	High
+MB-5470	Female	48.07	Basal	Moderate
+MB-5471	Female	67.54	LumA	Moderate
+MB-5472	Female	74.78	LumA	High
+MB-5473	Female	72.61	LumA	High
+MB-5474	Female	46.26	claudin-low	Moderate
+MB-5475	Female	73.55	LumB	High
+MB-5477	Female	59.02	LumB	High
+MB-5478	Female	72.23	LumA	Moderate
+MB-5481	Female	57.62	LumB	High
+MB-5482	Female	40.75	Basal	Moderate
+MB-5483	Female	44.5	Her2	High
+MB-5484	Female	47.3	LumA	Moderate
+MB-5485	Female	80.08	LumB	Moderate
+MB-5486	Female	75.65	LumB	High
+MB-5489	Female	53.6	LumA	High
+MB-5490	Female	65.31	LumA	High
+MB-5491	Female	72.25	LumB	Moderate
+MB-5492	Female	74.28	LumA	Low
+MB-5493	Female	69.84	LumB	High
+MB-5495	Female	42.64	LumA	High
+MB-5497	Female	69.56	LumB	Moderate
+MB-5498	Female	64.1	Her2	Moderate
+MB-5499	Female	65.5	LumA	High
+MB-5502	Female	51.62	LumB	High
+MB-5505	Female	74.26	LumB	Moderate
+MB-5510	Female	75.73	LumA	Moderate
+MB-5511	Female	54.18	Her2	High
+MB-5513	Female	86.55	Basal	Low
+MB-5514	Female	63.45	LumA	High
+MB-5518	Female	72.39	LumB	High
+MB-5519	Female	72.61	LumA	High
+MB-5520	Female	38.49	LumA	High
+MB-5521	Female	69.27	LumB	High
+MB-5525	Female	63.2	LumB	Moderate
+MB-5526	Female	45.42	Basal	High
+MB-5527	Female	53.48	claudin-low	
+MB-5529	Female	40.21	Basal	High
+MB-5530	Female	50.61	Basal	Low
+MB-5531	Female	66.56	claudin-low	High
+MB-5532	Female	69.66	LumA	High
+MB-5533	Female	71.64	Normal	Low
+MB-5534	Female	80.09	claudin-low	Moderate
+MB-5535	Female	49.87	Her2	High
+MB-5540	Female	76.53	LumB	High
+MB-5541	Female	60.13	LumA	Moderate
+MB-5543	Female	79.11	LumA	Low
+MB-5546	Female	40.96	Normal	
+MB-5547	Female	43.08	Basal	Moderate
+MB-5548	Female	62.43	claudin-low	High
+MB-5549	Female	54.83	Her2	Moderate
+MB-5550	Female	84.3	LumA	Moderate
+MB-5551	Female	67.24	Basal	Moderate
+MB-5552	Female	69.77	LumB	Moderate
+MB-5553	Female	70.52	LumB	Low
+MB-5554	Female	57.75	LumA	Moderate
+MB-5556	Female	53.56	LumB	High
+MB-5558	Female	35.13	Basal	Low
+MB-5559	Female	42.12	Basal	Low
+MB-5560	Female	44.05	Basal	Moderate
+MB-5562	Female	73.93	LumB	Moderate
+MB-5563	Female	76.3	LumA	Low
+MB-5565	Female	64.27	claudin-low	High
+MB-5566	Female	38.44	Basal	High
+MB-5567	Female	74.95	LumA	Moderate
+MB-5571	Female	78.84	LumA	High
+MB-5572	Female	47.88	claudin-low	
+MB-5575	Female	52.63	LumB	High
+MB-5576	Female	67.79	LumB	Moderate
+MB-5577	Female	68.64	claudin-low	High
+MB-5579	Female	68.82	LumA	Moderate
+MB-5580	Female	75.28	LumA	Moderate
+MB-5582	Female	46.43	LumA	Moderate
+MB-5583	Female	50.75	LumA	Moderate
+MB-5584	Female	69.55	Her2	High
+MB-5585	Female	75.88	LumA	
+MB-5588	Female	66.55	claudin-low	Moderate
+MB-5589	Female	70.86	LumA	High
+MB-5590	Female	64.93	LumB	Moderate
+MB-5591	Female	46.28	LumA	Moderate
+MB-5592	Female	66.01	LumB	Low
+MB-5593	Female	40.53	Her2	Low
+MB-5596	Female	54.27	LumA	Moderate
+MB-5597	Female	75.38	LumA	Moderate
+MB-5599	Female	62.88	LumA	High
+MB-5601	Female	61.73	LumA	High
+MB-5602	Female	39.7	Basal	High
+MB-5603	Female	70.79	LumA	High
+MB-5604	Female	66.88	LumB	High
+MB-5605	Female	40.37	LumB	High
+MB-5613	Female	80.21	LumB	High
+MB-5614	Female	62.87	LumA	Low
+MB-5616	Female	41.53	claudin-low	Moderate
+MB-5617	Female	81.63	LumA	High
+MB-5620	Female	79.42	LumA	Moderate
+MB-5622	Female	62.89	LumB	High
+MB-5623	Female	44.99	LumB	High
+MB-5624	Female	55.43	Basal	High
+MB-5625	Female	45.51	Basal	Moderate
+MB-5626	Female	73.75	LumA	High
+MB-5628	Female	65.06	LumB	High
+MB-5629	Female	71.36	LumA	Moderate
+MB-5632	Female	78.55	LumB	High
+MB-5633	Female	62.7	claudin-low	Moderate
+MB-5634	Female	55.53	Basal	High
+MB-5635	Female	57.2	LumA	High
+MB-5636	Female	68.49	LumB	High
+MB-5638	Female	65.14	LumA	Moderate
+MB-5640	Female	58	Normal	Low
+MB-5641	Female	78.64	LumB	Low
+MB-5642	Female	68.13	LumA	Moderate
+MB-5645	Female	71.31	LumA	High
+MB-5646	Female	58.4	LumB	Moderate
+MB-5647	Female	65.43	LumA	High
+MB-5648	Female	74.92	LumA	Low
+MB-5651	Female	51.98	claudin-low	Moderate
+MB-5652	Female	68.75	Normal	Moderate
+MB-5653	Female	60.72	LumB	High
+MB-5654	Female	82.94	LumB	High
+MB-5655	Female	67.57	Basal	High
+MB-5656	Female	74.76	Normal	Low
+MB-6001	Female	68.7	LumA	Moderate
+MB-6006	Female	86.61	LumA	Moderate
+MB-6007	Female	70.65	Her2	High
+MB-6008	Female	80.33	LumB	High
+MB-6010	Female	70.28	LumB	High
+MB-6011	Female	59.22	LumB	High
+MB-6012	Female	67.46	LumA	Moderate
+MB-6014	Female	44.48	Normal	Low
+MB-6016	Female	87.32	LumA	Moderate
+MB-6017	Female	72.19	LumA	Moderate
+MB-6018	Female	65.03	LumA	Low
+MB-6019	Female	67	Normal	High
+MB-6020	Female	75.63	LumB	Low
+MB-6021	Female	51.94	LumA	High
+MB-6022	Female	90	LumB	High
+MB-6023	Female	60.28	Normal	Moderate
+MB-6024	Female	65.63	LumA	Moderate
+MB-6026	Female	87.75	LumB	Moderate
+MB-6029	Female	63.35	LumA	High
+MB-6030	Female	66.76	LumA	High
+MB-6036	Female	44.65	claudin-low	Moderate
+MB-6039	Female	65.96	Her2	High
+MB-6042	Female	70.12	Normal	High
+MB-6044	Female	70.64	Her2	Moderate
+MB-6047	Female	72.94	Her2	High
+MB-6048	Female	58.84	Her2	High
+MB-6049	Female	62.29	Her2	High
+MB-6050	Female	51.07	LumA	High
+MB-6051	Female	65.39	LumA	Moderate
+MB-6052	Female	36.47	claudin-low	Low
+MB-6053	Female	69.39	LumB	Moderate
+MB-6055	Female	33.08	claudin-low	High
+MB-6058	Female	41.79	Basal	High
+MB-6059	Female	50.88	Normal	High
+MB-6060	Female	53.79	LumB	High
+MB-6062	Female	31.6	claudin-low	High
+MB-6063	Female	58.9	Normal	High
+MB-6065	Female	76.69	LumA	High
+MB-6068	Female	43.75	Basal	Moderate
+MB-6069	Female	75.55	LumA	Moderate
+MB-6071	Female	72.81	LumA	High
+MB-6075	Female	84.04	LumB	High
+MB-6077	Female	70.92	NC	Low
+MB-6079	Female	68.91	LumB	Moderate
+MB-6080	Female	79.04	LumB	High
+MB-6082	Female	46.47	Normal	Low
+MB-6083	Female	73.03	LumA	High
+MB-6085	Female	58.38	Her2	High
+MB-6092	Female	80.59	Normal	Moderate
+MB-6097	Female	68.59	LumA	High
+MB-6098	Female	28.29	Basal	High
+MB-6100	Female	53.45	Her2	High
+MB-6101	Female	82.51	Normal	High
+MB-6103	Female	66.28	Normal	Low
+MB-6105	Female	78.93	Her2	Moderate
+MB-6107	Female	71.38	Normal	Moderate
+MB-6108	Female	38.01	LumA	High
+MB-6113	Female	39.41	Her2	High
+MB-6114	Female	70.76	Her2	High
+MB-6116	Female	66.13	Her2	High
+MB-6118	Female	41.11	LumA	Low
+MB-6122	Female	54.74	Basal	Moderate
+MB-6124	Female	76.99	LumA	High
+MB-6125	Female	63.27	Normal	Moderate
+MB-6131	Female	57.27	Her2	High
+MB-6133	Female	74.6	LumA	High
+MB-6135	Female	69.38	LumB	High
+MB-6138	Female	85.85	LumB	Moderate
+MB-6141	Female	79.84	LumB	High
+MB-6143	Female	60.6	claudin-low	Moderate
+MB-6144	Female	64.55	claudin-low	High
+MB-6145	Female	60.41	LumB	High
+MB-6146	Female	51.04	Her2	High
+MB-6147	Female	76.01	claudin-low	Low
+MB-6149	Female	70.9	LumA	High
+MB-6150	Female	59.47	LumB	High
+MB-6152	Female	60.62	Basal	High
+MB-6154	Female	71.74	LumB	Moderate
+MB-6156	Female	49.5	Her2	High
+MB-6157	Female	86.29	Basal	Moderate
+MB-6160	Female	46.23	Her2	Moderate
+MB-6163	Female	71.62	LumA	High
+MB-6164	Female	77.45	LumB	High
+MB-6167	Female	75.02	LumA	High
+MB-6168	Female	64.95	LumA	High
+MB-6169	Female	39.17	Basal	Moderate
+MB-6171	Female	70.91	LumA	High
+MB-6178	Female	38.58	Basal	Moderate
+MB-6179	Female	59.08	LumA	High
+MB-6181	Female	83.09	LumA	High
+MB-6182	Female	56.47	Her2	High
+MB-6183	Female	66.24	LumB	High
+MB-6184	Female	35.02	Her2	High
+MB-6185	Female	75.44	LumA	Low
+MB-6187	Female	70.35	claudin-low	Low
+MB-6188	Female	41.92	claudin-low	High
+MB-6189	Female	56.25	LumB	Moderate
+MB-6190	Female	79.24	LumA	High
+MB-6192	Female	78.45	LumB	High
+MB-6194	Female	44.51	Normal	High
+MB-6195	Female	66.01	LumA	High
+MB-6200	Female	65.52	LumA	High
+MB-6201	Female	79.2	LumB	High
+MB-6204	Female	41.08	Normal	High
+MB-6206	Female	65.01		
+MB-6207	Female	80.76	LumA	High
+MB-6208	Female	56.93	Normal	High
+MB-6211	Female	82.1	LumA	High
+MB-6212	Female	61.81	LumA	High
+MB-6213	Female	60.75	LumA	High
+MB-6214	Female	74.43	LumA	High
+MB-6217	Female	47.51	LumB	Moderate
+MB-6218	Female	49.67	LumA	High
+MB-6223	Female	58.83	Basal	High
+MB-6224	Female	66.94	Her2	High
+MB-6225	Female	68.43	LumA	High
+MB-6226	Female	73.37	Normal	Moderate
+MB-6228	Female	37.33	claudin-low	Moderate
+MB-6229	Female	75.33	LumA	High
+MB-6230	Female	52.95	LumA	High
+MB-6231	Female	77.96	Normal	High
+MB-6232	Female	71.22	LumA	High
+MB-6233	Female	70.65	LumB	High
+MB-6234	Female	66.35	Normal	Moderate
+MB-6237	Female	75.62	Basal	High
+MB-6238	Female	84.87	LumA	High
+MB-6239	Female	52.84	Normal	High
+MB-6242	Female	41.29	Basal	High
+MB-6245	Female	47.01	Basal	High
+MB-6246	Female	58.39	Her2	High
+MB-6248	Female	51.22	Basal	High
+MB-6251	Female	48.59	Basal	High
+MB-6253	Female	62.9	LumA	High
+MB-6254	Female	78.69	LumB	Moderate
+MB-6256	Female	67.33	LumA	High
+MB-6257	Female	49.38	LumB	High
+MB-6263	Female	79.42	LumA	Moderate
+MB-6271	Female	64.4	LumA	High
+MB-6272	Female	36.93	claudin-low	Low
+MB-6273	Female	43.08	LumA	High
+MB-6280	Female	53.68	Basal	High
+MB-6281	Female	75.1	LumB	High
+MB-6283	Female	73.07	LumA	Low
+MB-6284	Female	67.81	LumB	Moderate
+MB-6286	Female	85.17	LumA	Moderate
+MB-6287	Female	58.08	LumB	Moderate
+MB-6288	Female	74.33	LumB	High
+MB-6297	Female	52.55	LumA	High
+MB-6300	Female	62.92	LumB	High
+MB-6302	Female	67.78	LumB	High
+MB-6305	Female	52.85	claudin-low	High
+MB-6306	Female	78.22	LumB	High
+MB-6308	Female	81.75	LumA	High
+MB-6312	Female	85.02	LumB	High
+MB-6314	Female	68.57	Her2	High
+MB-6317	Female	86.9	LumB	Moderate
+MB-6318	Female	81.37	Her2	High
+MB-6319	Female	57.9	Normal	High
+MB-6322	Female	80.93	LumB	High
+MB-6327	Female	76.56	LumB	High
+MB-6328	Female	75.89	LumA	High
+MB-6329	Female	68.48	LumB	High
+MB-6330	Female	36.81	Her2	High
+MB-6334	Female	60.12	Her2	High
+MB-6336	Female	63.22	Basal	Moderate
+MB-6337	Female	58.25	Basal	High
+MB-6344	Female	82	LumB	Moderate
+MB-6346	Female	63.2	LumB	High
+MB-6358	Female	57.77	Her2	High
+MB-6359	Female	73.42	Her2	
+MB-6363	Female	60.77	Basal	Moderate
+MB-7000	Female	69.28	LumB	Moderate
+MB-7001	Female	72.71	LumA	High
+MB-7002	Female	74.52	LumB	Moderate
+MB-7003	Female	50.44	Normal	Low
+MB-7004	Female	74.2	LumA	Moderate
+MB-7005	Female	70.84	LumB	High
+MB-7006	Female	58.8	LumA	Low
+MB-7007	Female	54.44	Basal	High
+MB-7008	Female	69.94	claudin-low	High
+MB-7009	Female	68.28	Basal	High
+MB-7010	Female	70.25	LumA	Moderate
+MB-7011	Female	68.9	LumB	Moderate
+MB-7012	Female	60.96	Basal	High
+MB-7013	Female	30.53	LumA	High
+MB-7014	Female	67.57	Basal	High
+MB-7015	Female	63.79	LumB	High
+MB-7017	Female	36.63	claudin-low	High
+MB-7018	Female	72.12	Her2	Moderate
+MB-7019	Female	68.44	LumB	Moderate
+MB-7020	Female	44.47	Her2	Moderate
+MB-7022	Female	70.61	LumB	High
+MB-7023	Female	66.66	claudin-low	High
+MB-7024	Female	54.92	LumB	High
+MB-7025	Female	65.22	claudin-low	High
+MB-7026	Female	35.27	LumB	Moderate
+MB-7027	Female	60.56	Her2	Moderate
+MB-7028	Female	65.94	LumB	High
+MB-7029	Female	43.45	LumA	Moderate
+MB-7030	Female	74.21	Basal	Low
+MB-7031	Female	60.58	Basal	High
+MB-7032	Female	79.36	LumA	Moderate
+MB-7034	Female	78.73	LumA	Moderate
+MB-7035	Female	45.3	Her2	Moderate
+MB-7036	Female	54.48	Basal	High
+MB-7037	Female	68.74	LumA	Moderate
+MB-7038	Female	57.62	Basal	High
+MB-7039	Female	78.19	Basal	Moderate
+MB-7040	Female	81.32	LumA	Moderate
+MB-7041	Female	79.48	LumA	Moderate
+MB-7042	Female	61.72	LumB	Moderate
+MB-7043	Female	72.65	claudin-low	High
+MB-7044	Female	67.24	claudin-low	Low
+MB-7045	Female	61.39	Her2	High
+MB-7046	Female	76.02	Her2	Moderate
+MB-7048	Female	36.27	Her2	High
+MB-7049	Female	48.75	Basal	High
+MB-7050	Female	64.99	Her2	Moderate
+MB-7051	Female	63.44	Her2	High
+MB-7052	Female	45.45	claudin-low	High
+MB-7053	Female	45.64	LumA	High
+MB-7054	Female	73.74	claudin-low	Low
+MB-7055	Female	54.87	Basal	Low
+MB-7056	Female	71.82	LumA	Moderate
+MB-7057	Female	72.81	Normal	High
+MB-7058	Female	45.81	Normal	Moderate
+MB-7059	Female	50.55	Her2	High
+MB-7060	Female	69.25	LumA	High
+MB-7061	Female	61.6	Normal	Moderate
+MB-7062	Female	63.77	LumA	High
+MB-7063	Female	76.77	LumA	High
+MB-7065	Female	45.35	LumB	Moderate
+MB-7066	Female	64.24	Her2	Low
+MB-7067	Female	69.64	Her2	Low
+MB-7068	Female	58.95	Her2	High
+MB-7069	Female	67.6	Her2	Moderate
+MB-7070	Female	68.76	Her2	High
+MB-7071	Female	27.56	Her2	Moderate
+MB-7072	Female	71.24	LumB	Moderate
+MB-7073	Female	54.69	Basal	High
+MB-7074	Female	51.36	Normal	Low
+MB-7075	Female	64.4	LumB	High
+MB-7076	Female	56.13	LumA	Moderate
+MB-7077	Female	37.89	LumA	High
+MB-7078	Female	74.8	claudin-low	Moderate
+MB-7079	Female	70.3	claudin-low	Low
+MB-7080	Female	64.01	LumA	High
+MB-7081	Female	69.12	claudin-low	Moderate
+MB-7082	Female	57.07	Her2	High
+MB-7083	Female	50.42	LumB	
+MB-7084	Female	74.07	Basal	High
+MB-7085	Female	60.5	Normal	Low
+MB-7086	Female	70.52	LumB	High
+MB-7087	Female	66.61	Basal	High
+MB-7088	Female	72.05	Her2	Moderate
+MB-7089	Female	47.7	claudin-low	Moderate
+MB-7090	Female	48.52	Basal	High
+MB-7091	Female	55.71	LumA	High
+MB-7092	Female	55.67	Her2	High
+MB-7093	Female	76.25	LumA	Moderate
+MB-7094	Female	60.75	LumB	Moderate
+MB-7095	Female	74.64	LumA	High
+MB-7096	Female	48.27	LumA	High
+MB-7097	Female	60.09	LumB	High
+MB-7099	Female	80.31	LumB	High
+MB-7100	Female	70.56	LumB	High
+MB-7101	Female	49.16	LumA	Low
+MB-7102	Female	73.16	LumB	Moderate
+MB-7104	Female	59.93	claudin-low	Moderate
+MB-7106	Female	80.13	LumA	Low
+MB-7107	Female	67.85	LumA	Moderate
+MB-7109	Female	67.27	LumB	High
+MB-7111	Female	52.12	Basal	Moderate
+MB-7112	Female	40.74	LumB	Low
+MB-7113	Female	66.04	LumA	Moderate
+MB-7114	Female	55.57	Basal	High
+MB-7115	Female	80.56	Her2	High
+MB-7116	Female	77.17	LumB	High
+MB-7118	Female	70.15	LumA	Moderate
+MB-7119	Female	54.53	Basal	High
+MB-7121	Female	49.02	claudin-low	Low
+MB-7122	Female	83.39	Basal	Moderate
+MB-7123	Female	56.97	LumA	Moderate
+MB-7124	Female	71.16	LumA	High
+MB-7127	Female	52.43	Normal	Moderate
+MB-7128	Female	71.05	LumA	High
+MB-7130	Female	72.28	LumB	High
+MB-7131	Female	58.04	LumB	Moderate
+MB-7132	Female	69.06	LumB	Moderate
+MB-7133	Female	71.41	LumB	High
+MB-7135	Female	56.93	Her2	Low
+MB-7137	Female	64.24	LumA	Moderate
+MB-7138	Female	68.16	LumB	High
+MB-7140	Female	58.27	LumB	Moderate
+MB-7141	Female	78.16	LumA	High
+MB-7142	Female	55.52	LumB	High
+MB-7143	Female	61.38	Her2	High
+MB-7144	Female	59.34	LumB	High
+MB-7145	Female	44.42	Basal	High
+MB-7147	Female	76.98	LumB	High
+MB-7148	Female	62.97	LumA	Low
+MB-7149	Female	66.52	LumB	Moderate
+MB-7150	Female	70.88	LumB	High
+MB-7151	Female	59.06	Basal	High
+MB-7152	Female	62.13	Her2	High
+MB-7153	Female	74.11	Her2	High
+MB-7154	Female	77.54	Basal	High
+MB-7155	Female	41.14	Basal	High
+MB-7157	Female	56.86	LumB	High
+MB-7158	Female	50.73	claudin-low	High
+MB-7159	Female	60.45	Basal	High
+MB-7160	Female	51.34	Her2	High
+MB-7161	Female	47.67	LumA	Low
+MB-7162	Female	59.84	LumA	Moderate
+MB-7163	Female	43.81	LumA	Moderate
+MB-7164	Female	49.13	LumA	High
+MB-7165	Female	28.78	Basal	High
+MB-7167	Female	43.26	Her2	High
+MB-7168	Female	60.33	LumA	Low
+MB-7170	Female	58.56	LumA	High
+MB-7171	Female	71.82	LumB	High
+MB-7172	Female	62.7	LumB	High
+MB-7173	Female	67.4	LumA	High
+MB-7174	Female	60.63	LumB	High
+MB-7176	Female	50.51	LumA	High
+MB-7181	Female	63.09	LumB	High
+MB-7182	Female	58.26	Her2	Moderate
+MB-7185	Female	70.76	LumA	High
+MB-7186	Female	48.92	LumB	High
+MB-7187	Female	49.35	Normal	Moderate
+MB-7188	Female	68.45	LumB	High
+MB-7189	Female	58.75	LumB	High
+MB-7193	Female	76.65	LumB	Moderate
+MB-7194	Female	63.71	LumB	High
+MB-7195	Female	72.99	LumA	Moderate
+MB-7196	Female	67.99	Her2	High
+MB-7197	Female	70.58	LumB	High
+MB-7198	Female	67.89	Basal	High
+MB-7199	Female	81.14	LumB	High
+MB-7200	Female	71.69	LumB	Moderate
+MB-7201	Female	62.07	claudin-low	High
+MB-7205	Female	38.17	Basal	Moderate
+MB-7207	Female	43.28	Her2	
+MB-7208	Female	48.83	Basal	High
+MB-7212	Female	62.26	LumA	High
+MB-7215	Female	60.15	claudin-low	Moderate
+MB-7216	Female	79.23	LumB	Moderate
+MB-7217	Female	62.61	LumA	Low
+MB-7218	Female	57.87	LumA	Moderate
+MB-7219	Female	60.07	LumA	High
+MB-7220	Female	70.97	LumB	Moderate
+MB-7225	Female	49.61	Basal	High
+MB-7226	Female	67.88	LumB	High
+MB-7227	Female	72.66	Normal	Moderate
+MB-7228	Female	58.92	Normal	Low
+MB-7229	Female	73.52	LumA	High
+MB-7230	Female	51.45	LumA	Moderate
+MB-7231	Female	68.41	LumA	Moderate
+MB-7232	Female	58.37	LumA	High
+MB-7233	Female	74.76	Her2	Moderate
+MB-7234	Female	63.43	LumB	High
+MB-7235	Female	62.45	LumA	High
+MB-7236	Female	51.46	LumB	Moderate
+MB-7237	Female	77.37	NC	Moderate
+MB-7238	Female	71.11	Her2	High
+MB-7241	Female	47.85	LumB	Moderate
+MB-7243	Female	78.89	LumA	Moderate
+MB-7244	Female	54.81	LumA	Moderate
+MB-7249	Female	75.13	LumA	Low
+MB-7250	Female	48.45	Her2	Moderate
+MB-7251	Female	54.66	Her2	Moderate
+MB-7252	Female	74.8	Her2	High
+MB-7253	Female	69.72	LumB	High
+MB-7254	Female	62.46	LumA	Moderate
+MB-7256	Female	50.92	Her2	High
+MB-7258	Female	45.11	Basal	High
+MB-7260	Female	52.41	Her2	Moderate
+MB-7262	Female	83.8	Her2	Moderate
+MB-7263	Female	63.89	LumB	High
+MB-7264	Female	60.57	Normal	Moderate
+MB-7266	Female	59.82	LumB	Moderate
+MB-7267	Female	28.37	Basal	Moderate
+MB-7268	Female	34.64	LumA	Moderate
+MB-7269	Female	36.6	Basal	Moderate
+MB-7270	Female	50.84	Basal	High
+MB-7273	Female	47.47	Her2	High
+MB-7275	Female	30.02	Her2	High
+MB-7276	Female	61.27	LumA	High
+MB-7277	Female	56.78	LumA	High
+MB-7278	Female	67.89	LumA	High
+MB-7279	Female	86.14	Her2	High
+MB-7280	Female	63.5	LumA	High
+MB-7281	Female	51.22	Her2	Moderate
+MB-7283	Female	54.42	LumB	Moderate
+MB-7284	Female	61.23	LumA	High
+MB-7285	Female	53.14	claudin-low	Moderate
+MB-7286	Female	66.48	LumB	High
+MB-7287	Female	63.09	LumB	Moderate
+MB-7288	Female	55.7	LumB	High
+MB-7289	Female	51.87	Normal	Moderate
+MB-7291	Female	53.87	claudin-low	High
+MB-7292	Female	52.9	LumB	High
+MB-7293	Female	56.9	LumA	High
+MB-7294	Female	59.2	LumB	High
+MB-7295	Female	43.1	LumA	High
+MB-7296	Female	42.88	LumB	High
+MB-7297	Female	62.9	LumB	High
+MB-7298	Female	61.16	LumB	Moderate
+MB-7299	Female	60.02	LumB	High
+MTS-T0035	Female	55.64		
+MTS-T0058	Female	48		
+MTS-T0059	Female	82		
+MTS-T0060	Female	61		
+MTS-T0061	Female	60		
+MTS-T0062	Female	58		
+MTS-T0063	Female	64		
+MTS-T0064	Female	63		
+MTS-T0065	Female	57		
+MTS-T0066	Female	73		
+MTS-T0067	Female	32		
+MTS-T0068	Female	66		
+MTS-T0069	Female	78		
+MTS-T0070	Female	76		
+MTS-T0071	Female	64		
+MTS-T0072	Female	51		
+MTS-T0073	Female	53		
+MTS-T0074	Female	59		
+MTS-T0075	Female	51		
+MTS-T0076	Female	80		
+MTS-T0077	Female	78		
+MTS-T0078	Female	70		
+MTS-T0079	Female	78		
+MTS-T0080	Female	59		
+MTS-T0081	Female	76		
+MTS-T0082	Female	75		
+MTS-T0083	Female	54		
+MTS-T0084	Female	87		
+MTS-T0085	Female	67		
+MTS-T0086	Female	64		
+MTS-T0087	Female	42		
+MTS-T0088	Female	89		
+MTS-T0089	Female	70		
+MTS-T0090	Female	49		
+MTS-T0091	Female	65		
+MTS-T0092	Female	52		
+MTS-T0093	Female	73		
+MTS-T0094	Female	83		
+MTS-T0095	Female	62		
+MTS-T0131	Female	36		
+MTS-T0132	Female	64		
+MTS-T0133	Female	53		
+MTS-T0134	Female	40		
+MTS-T0135	Female	59		
+MTS-T0136	Female	46		
+MTS-T0137	Female	41		
+MTS-T0138	Female	54		
+MTS-T0139	Female	70		
+MTS-T0140	Female	45		
+MTS-T0141	Female	64		
+MTS-T0142	Female	35		
+MTS-T0143	Female	51		
+MTS-T0144	Female	43		
+MTS-T0145	Female	49		
+MTS-T0146	Female	67		
+MTS-T0147	Female	52		
+MTS-T0148	Female	56		
+MTS-T0149	Female	35		
+MTS-T0150	Female	38		
+MTS-T0151	Female	53		
+MTS-T0152	Female	45		
+MTS-T0153	Female	58		
+MTS-T0154	Female	58		
+MTS-T0155	Female	43		
+MTS-T0156	Female	49		
+MTS-T0157	Female	62		
+MTS-T0158	Female	46		
+MTS-T0159	Female	75		
+MTS-T0160	Female	36		
+MTS-T0161	Female	39		
+MTS-T0162	Female			
+MTS-T0163	Female	50		
+MTS-T0164	Female	73		
+MTS-T0165	Female	56.22		
+MTS-T0166	Female	44.28		
+MTS-T0167	Female	58.77		
+MTS-T0168	Female	57.81		
+MTS-T0169	Female	50.1		
+MTS-T0170	Female	40.84		
+MTS-T0171	Female	51.24		
+MTS-T0172	Female	32.84		
+MTS-T0173	Female	64.2		
+MTS-T0174	Female	38.6		
+MTS-T0175	Female	50.65		
+MTS-T0176	Female	56.49		
+MTS-T0177	Female	65.7		
+MTS-T0178	Female	54.54		
+MTS-T0179	Female	62.14		
+MTS-T0180	Female	52.63		
+MTS-T0181	Female	54.84		
+MTS-T0182	Female	50.52		
+MTS-T0183	Female	39.78		
+MTS-T0184	Female	47		
+MTS-T0185	Female	50.22		
+MTS-T0186	Female	41.52		
+MTS-T0187	Female	47.13		
+MTS-T0188	Female	50.34		
+MTS-T0189	Female	50		
+MTS-T0190	Female	40.2		
+MTS-T0191	Female	56.65		
+MTS-T0192	Female	83.87		
+MTS-T0193	Female	68.05		
+MTS-T0194	Female	75.68		
+MTS-T0195	Female	40.41		
+MTS-T0196	Female	80.79		
+MTS-T0197	Female	46.65		
+MTS-T0198	Female	88.45		
+MTS-T0199	Female	75.61		
+MTS-T0200	Female	58.85		
+MTS-T0201	Female	43.28		
+MTS-T0202	Female	56.8		
+MTS-T0203	Female	50.99		
+MTS-T0204	Female	47.93		
+MTS-T0205	Female	77.73		
+MTS-T0206	Female	65.24		
+MTS-T0207	Female	72.77		
+MTS-T0208	Female	52.28		
+MTS-T0209	Female	82.41		
+MTS-T0210	Female	66.13		
+MTS-T0211	Female	54.59		
+MTS-T0212	Female	70.34		
+MTS-T0213	Female	73.42		
+MTS-T0214	Female	79.92		
+MTS-T0215	Female	46.99		
+MTS-T0216	Female	45.54		
+MTS-T0217	Female	58.5		
+MTS-T0218	Female	70.5		
+MTS-T0219	Female	50.78		
+MTS-T0220	Female	44.19		
+MTS-T0221	Female	40.48		
+MTS-T0222	Female	52.28		
+MTS-T0223	Female	74.4		
+MTS-T0224	Female	56.09		
+MTS-T0225	Female	66.04		
+MTS-T0226	Female	65.22		
+MTS-T0227	Female	63.19		
+MTS-T0228	Female	65.71		
+MTS-T0229	Female	62.29		
+MTS-T0230	Female	47.55		
+MTS-T0231	Female	42.57		
+MTS-T0232	Female	69.55		
+MTS-T0233	Female	64.19		
+MTS-T0234	Female	59.48		
+MTS-T0235	Female	63.01		
+MTS-T0236	Female	59.61		
+MTS-T0237	Female	67.36		
+MTS-T0238	Female	49.98		
+MTS-T0239	Female	54.15		
+MTS-T0240	Female	63.93		
+MTS-T0241	Female	61.83		
+MTS-T0242	Female	62.81		
+MTS-T0243	Female	70.24		
+MTS-T0244	Female	63.07		
+MTS-T0245	Female	57.43		
+MTS-T0246	Female	86.4		
+MTS-T0247	Female	35.01		
+MTS-T0248	Female	76.34		
+MTS-T0249	Female	46.81		
+MTS-T0250	Female			
+MTS-T0251	Female			
+MTS-T0252	Female	68.83		
+MTS-T0253	Female	40.86		
+MTS-T0254	Female	69.75		
+MTS-T0255	Female	69.55		
+MTS-T0256	Female	63.58		
+MTS-T0257	Female	62.61		
+MTS-T0258	Female	50.58		
+MTS-T0259	Female	63.6		
+MTS-T0260	Female	56.95		
+MTS-T0261	Female	50.95		
+MTS-T0262	Female	51.33		
+MTS-T0266	Female	56.39		
+MTS-T0273	Female	86.17		
+MTS-T0275	Female	53.21		
+MTS-T0276	Female	70		
+MTS-T0279	Female	63.51		
+MTS-T0281	Female	74.28		
+MTS-T0285	Female	54.8		
+MTS-T0286	Female	61.07		
+MTS-T0299	Female	56.76		
+MTS-T0303	Female	51.34		
+MTS-T0304	Female	68.08		
+MTS-T0305	Female	86.21		
+MTS-T0312	Female	67.5		
+MTS-T0313	Female	37.79		
+MTS-T0325	Female	38.26		
+MTS-T0327	Female	46		
+MTS-T0328	Female	36		
+MTS-T0329	Female	61		
+MTS-T0330	Female	44		
+MTS-T0331	Female	43		
+MTS-T0332	Female	70		
+MTS-T0333	Female	46		
+MTS-T0334	Female	43		
+MTS-T0335	Female	63		
+MTS-T0336	Female	60		
+MTS-T0337	Female	65		
+MTS-T0338	Female	70		
+MTS-T0339	Female	67		
+MTS-T0340	Female	64		
+MTS-T0341	Female	64		
+MTS-T0342	Female	63		
+MTS-T0343	Female	50		
+MTS-T0344	Female	57		
+MTS-T0345	Female	45		
+MTS-T0346	Female	54		
+MTS-T0347	Female	45		
+MTS-T0348	Female	50		
+MTS-T0349	Female	45		
+MTS-T0350	Female	49		
+MTS-T0351	Female	63		
+MTS-T0352	Female	60		
+MTS-T0353	Female	62		
+MTS-T0354	Female	65		
+MTS-T0355	Female	68		
+MTS-T0356	Female	56		
+MTS-T0357	Female	41		
+MTS-T0358	Female	63		
+MTS-T0359	Female	66		
+MTS-T0360	Female	42		
+MTS-T0361	Female	49		
+MTS-T0362	Female	65		
+MTS-T0363	Female	45		
+MTS-T0364	Female	53		
+MTS-T0365	Female	57		
+MTS-T0366	Female	57		
+MTS-T0367	Female	52		
+MTS-T0368	Female	54		
+MTS-T0369	Female	32		
+MTS-T0370	Female	56		
+MTS-T0371	Female	47		
+MTS-T0372	Female	67		
+MTS-T0373	Female	55		
+MTS-T0374	Female	66		
+MTS-T0375	Female	63		
+MTS-T0376	Female	63		
+MTS-T0377	Female	68		
+MTS-T0378	Female	40		
+MTS-T0379	Female	40		
+MTS-T0380	Female	47		
+MTS-T0381	Female	67		
+MTS-T0382	Female	47		
+MTS-T0383	Female	65		
+MTS-T0384	Female	57		
+MTS-T0385	Female	66		
+MTS-T0386	Female	69		
+MTS-T0387	Female	64		
+MTS-T0388	Female	63		
+MTS-T0389	Female	57		
+MTS-T0390	Female	65		
+MTS-T0391	Female	69		
+MTS-T0392	Female	47		
+MTS-T0393	Female	62		
+MTS-T0394	Female	61		
+MTS-T0395	Female	66		
+MTS-T0396	Female	53		
+MTS-T0397	Female	69		
+MTS-T0398	Female	64		
+MTS-T0399	Female	58		
+MTS-T0400	Female	69		
+MTS-T0401	Female	62		
+MTS-T0402	Female	59		
+MTS-T0403	Female	52		
+MTS-T0404	Female	68		
+MTS-T0405	Female	55		
+MTS-T0406	Female	51		
+MTS-T0407	Female	55		
+MTS-T0408	Female	68		
+MTS-T0409	Female	41		
+MTS-T0456	Female	53.55		
+MTS-T0466	Female	47.88		
+MTS-T0468	Female	81.55		
+MTS-T0479	Female	57.07		
+MTS-T0490	Female	74.13		
+MTS-T0508	Female	74.05		
+MTS-T0510	Female	32.87		
+MTS-T0515	Female	70.28		
+MTS-T0516	Female	65.66		
+MTS-T0525	Female	51.66		
+MTS-T0528	Female	81.33		
+MTS-T0558	Female	72.01		
+MTS-T0600	Female	67.42		
+MTS-T0602	Female	56.88		
+MTS-T0646	Female	63.54		
+MTS-T0652	Female	59.27		
+MTS-T0673	Female	65.81		
+MTS-T0685	Female	63.25		
+MTS-T0689	Female	52		
+MTS-T0690	Female	54		
+MTS-T0691	Female	39		
+MTS-T0692	Female	53		
+MTS-T0693	Female	52		
+MTS-T0694	Female	35		
+MTS-T0695	Female	45		
+MTS-T0696	Female	51		
+MTS-T0697	Female	53		
+MTS-T0698	Female	51		
+MTS-T0699	Female	47		
+MTS-T0700	Female	36		
+MTS-T0701	Female	49		
+MTS-T0702	Female	58		
+MTS-T0703	Female	52		
+MTS-T0704	Female	47		
+MTS-T0705	Female	34		
+MTS-T0706	Female	52		
+MTS-T0707	Female	43		
+MTS-T0708	Female	43		
+MTS-T0709	Female	45		
+MTS-T0710	Female	52		
+MTS-T0711	Female	56		
+MTS-T0712	Female	46		
+MTS-T0713	Female	50		
+MTS-T0714	Female	43		
+MTS-T0715	Female	45		
+MTS-T0716	Female	36		
+MTS-T0717	Female	42		
+MTS-T0718	Female	58		
+MTS-T0719	Female	43		
+MTS-T0720	Female	60		
+MTS-T0721	Female	39		
+MTS-T0722	Female	45		
+MTS-T0723	Female	60		
+MTS-T0724	Female	43		
+MTS-T0725	Female	46		
+MTS-T0726	Female	65		
+MTS-T0737	Female	59.18		
+MTS-T0788	Female	62.72		
+MTS-T0824	Female	74.7		
+MTS-T0877	Female	78.94		
+MTS-T0883	Female	74.41		
+MTS-T0911	Female	64.33		
+MTS-T0927	Female	73.15		
+MTS-T0951	Female	61.18		
+MTS-T1000	Female			
+MTS-T1020	Female	62.45		
+MTS-T1047	Female			
+MTS-T1088	Female	52.12		
+MTS-T1134	Female	62.97		
+MTS-T1138	Female	69.63		
+MTS-T1161	Female			
+MTS-T1185	Female	76.32		
+MTS-T1189	Female	70.6		
+MTS-T1191	Female	55.07		
+MTS-T1203	Female	36.95		
+MTS-T1213	Female	50.92		
+MTS-T1223	Female	50.01		
+MTS-T1240	Female	57.94		
+MTS-T1248	Female	32.69		
+MTS-T1259	Female	42.39		
+MTS-T1264	Female	46.5		
+MTS-T1269	Female	86.16		
+MTS-T1270	Female	79.9		
+MTS-T1272	Female	53.69		
+MTS-T1273	Female	73.89		
+MTS-T1275	Female	82.84		
+MTS-T1276	Female	82.49		
+MTS-T1277	Female	59.91		
+MTS-T1278	Female	69.47		
+MTS-T1279	Female	60		
+MTS-T1280	Female	59		
+MTS-T1281	Female	47		
+MTS-T1282	Female	31		
+MTS-T1283	Female	65		
+MTS-T1284	Female	47		
+MTS-T1285	Female	62		
+MTS-T1286	Female	51		
+MTS-T1287	Female	57		
+MTS-T1288	Female	52		
+MTS-T1289	Female	46		
+MTS-T1290	Female	64		
+MTS-T1291	Female	47		
+MTS-T1292	Female	61		
+MTS-T1293	Female	56		
+MTS-T1294	Female	37		
+MTS-T1295	Female	37		
+MTS-T1296	Female	37		
+MTS-T1297	Female	55		
+MTS-T1298	Female	37		
+MTS-T1299	Female	60		
+MTS-T1300	Female	49		
+MTS-T1301	Female	40		
+MTS-T1302	Female	42		
+MTS-T1303	Female	30		
+MTS-T1304	Female	42		
+MTS-T1305	Female	41		
+MTS-T1306	Female	58		
+MTS-T1307	Female	55		
+MTS-T1308	Female	40		
+MTS-T1309	Female	27		
+MTS-T1310	Female	32		
+MTS-T1311	Female	36		
+MTS-T1312	Female	59		
+MTS-T1313	Female	61		
+MTS-T1314	Female	69		
+MTS-T1326	Female	70.05		
+MTS-T1329	Female	68.48		
+MTS-T1366	Female	73.78		
+MTS-T1454	Female	60.98		
+MTS-T1501	Female	86		
+MTS-T1502	Female	54.82		
+MTS-T1503	Female	44.11		
+MTS-T1504	Female	51.7		
+MTS-T1514	Female	76		
+MTS-T1515	Female	40.94		
+MTS-T1516	Female	43.89		
+MTS-T1517	Female	61.55		
+MTS-T1522	Female	81.59		
+MTS-T1525	Female	76.18		
+MTS-T1526	Female	35.45		
+MTS-T1527	Female	64.51		
+MTS-T1537	Female	71.88		
+MTS-T1548	Female	37.09		
+MTS-T1549	Female	57.41		
+MTS-T1560	Female	53.81		
+MTS-T1561	Female	65.04		
+MTS-T1571	Female	78		
+MTS-T1576	Female	46.14		
+MTS-T1582	Female	71.74		
+MTS-T1583	Female	78.27		
+MTS-T1605	Female	70.68		
+MTS-T1616	Female	71.2		
+MTS-T1633	Female	29.96		
+MTS-T1659	Female	73.84		
+MTS-T1706	Female	63.02		
+MTS-T1774	Female	60.55		
+MTS-T1800	Female	54.27		
+MTS-T1829	Female	78.29		
+MTS-T1847	Female	75.92		
+MTS-T1865	Female	82.28		
+MTS-T1872	Female	37.22		
+MTS-T1922	Female	42.85		
+MTS-T1945	Female	63.72		
+MTS-T1954	Female	67.7		
+MTS-T1962	Female	54.02		
+MTS-T1971	Female	76.7		
+MTS-T1973	Female	75.3		
+MTS-T1983	Female	86.69		
+MTS-T1985	Female	62.8		
+MTS-T1991	Female	73.51		
+MTS-T2018	Female	71.97		
+MTS-T2030	Female	32.95		
+MTS-T2031	Female	50.69		
+MTS-T2043	Female	47.47		
+MTS-T2044	Female	81.05		
+MTS-T2047	Female	51.29		
+MTS-T2053	Female	62.91		
+MTS-T2054	Female	42.08		
+MTS-T2055	Female	45.99		
+MTS-T2064	Female	48.49		
+MTS-T2065	Female	59.35		
+MTS-T2066	Female	40.87		
+MTS-T2068	Female	70.92		
+MTS-T2073	Female	67.28		
+MTS-T2074	Female	69.72		
+MTS-T2075	Female	69.58		
+MTS-T2076	Female	47.87		
+MTS-T2083	Female	59.42		
+MTS-T2084	Female	46.21		
+MTS-T2085	Female	77.97		
+MTS-T2086	Female	28.83		
+MTS-T2087	Female	44.04		
+MTS-T2090	Female	81.42		
+MTS-T2094	Female	52.11		
+MTS-T2095	Female	55.17		
+MTS-T2096	Female	57.19		
+MTS-T2097	Female	66.83		
+MTS-T2104	Female	66.74		
+MTS-T2105	Female	77.09		
+MTS-T2106	Female	53.73		
+MTS-T2107	Female	67.01		
+MTS-T2115	Female	57.83		
+MTS-T2116	Female	60.02		
+MTS-T2117	Female	52.25		
+MTS-T2118	Female	50.39		
+MTS-T2126	Female	72.64		
+MTS-T2127	Female	72.9		
+MTS-T2128	Female	45.24		
+MTS-T2129	Female	62.36		
+MTS-T2150	Female	64.69		
+MTS-T2153	Female	67.57		
+MTS-T2167	Female	73.59		
+MTS-T2178	Female	61.47		
+MTS-T2189	Female	52		
+MTS-T2190	Female	47.6		
+MTS-T2191	Female	35.78		
+MTS-T2206	Female	43.39		
+MTS-T2212	Female	73.45		
+MTS-T2291	Female	55.06		
+MTS-T2304	Female	33.96		
+MTS-T2320	Female	47.28		
+MTS-T2391	Female	45.33		
+MTS-T2392	Female	43.04		
+MTS-T2393	Female	59.5		
+MTS-T2398	Female	58.7		
+MTS-T2402	Female	72.88		
+MTS-T2403	Female	77.31		
+MTS-T2404	Female	55.77		
+MTS-T2405	Female	68.08		
+MTS-T2406	Female	71.38		
+MTS-T2407	Female	28.05		
+MTS-T2408	Female	66.53		
+MTS-T2409	Female	73.81		
+MTS-T2410	Female	36.04		
+MTS-T2412	Female	65.45		
+MTS-T2413	Female	64.94		
+MTS-T2414	Female	63.22		
+MTS-T2415	Female	83.32		
+MTS-T2416	Female	64.08		
+MTS-T2417	Female	46.52		
+MTS-T2418	Female	52.93		
+MTS-T2419	Female	63.16		
+MTS-T2420	Female			
+MTS-T2421	Female	82.56		
+MTS-T2422	Female			
+MTS-T2423	Female	76.22		
+MTS-T2424	Female	69		
+MTS-T2425	Female	72		
+MTS-T2426	Female	64.35		
+MTS-T2427	Female	67.58		
+MTS-T2428	Female	70.05		
+MTS-T2429	Female	63.6		
+MTS-T2430	Female			
+MTS-T2431	Female			
+MTS-T2432	Female			

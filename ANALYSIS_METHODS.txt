@@ -1,0 +1,16 @@
+METABRIC / TCGA-BRCA targeted molecular analysis
+25 November 2026
+
+Input: the six distinct uploaded expression and clinical tables. METABRIC uses 20 selected gene rows from the original matrix. TCGA uses the original uploaded RSEM matrix. No external BMI or purity data were supplied. Clinical files are matched on sample/patient ID; only female primary tumour samples are retained. All 20 genes have unique rows and complete numeric values in the eligible samples.
+
+Reproduction: install Python 3 with numpy, pandas, scipy, statsmodels, matplotlib. Run:
+  python scripts/analyse.py --input data --output results
+Prepare the TCGA inputs as described in README.md. The primary results are in results/primary_adjusted.csv. No random sampling is used.
+
+Primary family: 5 ligand/receptor genes x 4 scores (20 tests per cohort); age, stage I-IV and subtype adjusted partial rank correlations. Stage X, missing, and METABRIC stage 0 are not included in adjusted stage models. The scores are means of within-cohort standardized gene expression; TCGA values are log2(1+RSEM) before standardization; METABRIC supplied normalized values are not log-transformed again. Only selected scores are tested; no gene-wide inference. The remaining 20-gene panel members are retained for future analysis but are not used in the four primary scores.
+
+Unadjusted, complete-case unadjusted, age/subtype-adjusted, four common subtype restriction, CD8-adjusted (10 tests), METABRIC cellularity-adjusted and CD8+cellularity-adjusted, and subtype-stratified analyses (80 tests across four subtypes per cohort) are reported as exploratory/sensitivity families. FDR is Benjamini-Hochberg within each cohort and family. Each table reports n, partial rank rho, approximate t-test p and approximate Fisher-transformed confidence intervals; rank_beta and HC3 columns provide robust linear-regression sensitivity checks. Replication = same direction and q<0.05 in both cohorts; no pooled cross-platform estimate, no formal test of cohort or subtype interaction, no preregistration claim. Stage and subtype are categorical, ranked age continuous. No covariate imputation. No direct tumour purity estimate; METABRIC cellularity is a categorical proxy. Adjustment for CD8 is a statistical sensitivity analysis, not causal mediation or a per-cell functional assay.
+
+Results: primary adjusted eight of 20 replicate; all eight also survive HC3 FDR. CD8-adjusted four of ten replicate by partial rank test, three by HC3; the LEPR-cytolytic association fails HC3 FDR in TCGA. Five of 80 subtype-stratified associations replicate in both, all five survive HC3 FDR. None of the adjusted proliferation associations replicate. See cross_cohort_replication.csv for all effects, including non-supportive findings. The forest plots report approximate individual 95% CIs, not multiplicity-adjusted intervals. PNG is for review, EPS for LaTeX. These associations describe transcriptional patterns across cohorts.
+
+Source studies and data provenance: https://www.cbioportal.org/study/summary?id=brca_metabric ; https://www.cbioportal.org/study/summary?id=brca_tcga_pan_can_atlas_2018 . Cite the cohort studies listed in references.bib. The standardized GZMA/PRF1 score is an adapted transcriptional score, not the original TPM-geometric-mean CYT measure of Rooney et al.

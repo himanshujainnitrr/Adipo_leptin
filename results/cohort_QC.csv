@@ -1,0 +1,3 @@
+cohort,expression_samples,clinical_patients,clinical_samples,matched_samples,female_primary,unmatched_expression,missing_gene_values,age_available,stage_I_IV_available,subtype_available,complete_age_stage_subtype,BMI_column_present,weight_nonmissing,cellularity_available
+METABRIC,1980,2509,2509,1980,1980,0,0,1980,1454,1974,1451,False,,1917.0
+TCGA,1082,1084,1084,1082,1070,0,0,1070,1051,981,963,False,0.0,

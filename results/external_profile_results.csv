@@ -1,0 +1,7 @@
+Study,Stratum,Group,n,Summary,Leptin_ng_mL,Adiponectin_ug_mL,beta_critical,index_at_coimbra_reference
+Mantzoros2004,Premenopausal,Controls,44,Mean,22.0,13.0,2.611904664090966,0.8170995169957567
+Mantzoros2004,Premenopausal,Cases,49,Mean,18.7,14.5,3.0401692216262717,0.7546124739280156
+Mantzoros2004,Postmenopausal,Controls,123,Mean,24.9,19.0,3.0447641254440363,0.7402673458316237
+Mantzoros2004,Postmenopausal,Cases,125,Mean,26.6,17.6,2.846835453091809,0.7691259642104901
+Ollberding2013,Postmenopausal,Controls,706,Median,19.0,10.0,2.3199901926996804,0.8775370649933781
+Ollberding2013,Postmenopausal,Cases,706,Median,22.9,8.9,1.9041931617500598,0.9679542660723902
